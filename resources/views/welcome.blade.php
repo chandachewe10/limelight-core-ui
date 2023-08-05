@@ -41,7 +41,7 @@
 	<!-- Header Section -->
 	<header class="header-section">
 		<a href="{{'/'}}" class="site-logo">
-		<h3><span style="color: white;">CASH</span><span style="color:royalblue">XPRESS</span></h3>
+		<h3><span style="color: white;">CASH</span><span style="color:royalblue">FINANCIALS</span></h3>
 		</a>
 		<nav class="header-nav">
 			<ul class="main-menu">
@@ -53,7 +53,7 @@
 			</ul>
 			<div class="header-right">
 				<a href="#" class="hr-btn"><i class="flaticon-029-telephone-1"></i>Call us now! </a>
-				<div class="hr-btn hr-btn-2">+26 0972960400</div>
+				<div class="hr-btn hr-btn-2">+260974447077</div>
 			</div>
 		</nav>
 	</header>
@@ -76,7 +76,7 @@
 
 
 <!--Loan Calculator For starter pack starts Here-->
-				<div id="starter-pack" class="col-lg-7">
+<div id="civil-servant" class="col-lg-7">
 					
 					<form class="hero-form">
 						
@@ -84,19 +84,14 @@
 				
 <ul class="nav nav-pills">
   <li class="nav-item">
-    <a class="nav-link active" aria-current="page" onclick="starter_pack();" href="javascript:void(0)"><strong>CIVIL SERVANTS</strong></a>
+    <a class="nav-link active" aria-current="page" onclick="civil_servants();" href="javascript:void(0)"><strong>CIVIL SERVANTS</strong></a>
   </li>
+
+  
   <li class="nav-item">
-    <a class="nav-link" onclick="private_sector();" href="javascript:void(0)"><strong>PRIVATE SECTOR</strong></a>
+    <a class="nav-link" onclick="collateral_loans();" href="javascript:void(0)"><strong>COLLATERAL BASED</strong></a>
   </li>
-  <li class="nav-item">
-    <a class="nav-link" onclick="auto_loan();" href="javascript:void(0)"><strong>AUTO LOAN</strong></a>
-  </li>
-  <!--
-  <li class="nav-item">
-    <a class="nav-link" onclick="group_loan();" href="javascript:void(0)"><strong>GROUP LOAN</strong></a>
-  </li>
--->
+  
 </ul>
 
 <hr>
@@ -105,7 +100,7 @@
 
 
 
-					<h5 style="color: white;font-weight: bold;">CIVIL SERVANTS (STARTER PACK)</h5>	
+<h5 style="color: white;font-weight: bold;">CIVIL SERVANTS</h5>	
 					
 <hr style="background-color: rgb(124, 117, 117);">
 <!--Amount output-->
@@ -168,8 +163,11 @@
 
 
 
-<!--Loan Calculator For term loan starts Here-->
-<div id="private-sector" style="display: none;" class="col-lg-7">
+
+
+
+<!--Loan Calculator For Collateral based starts Here-->
+<div id="collateral-loan" style="display: none;" class="col-lg-7">
 					
 					<form class="hero-form">
 						
@@ -177,19 +175,13 @@
 				
 				<ul class="nav nav-pills">
   <li class="nav-item">
-    <a class="nav-link" onclick="starter_pack();" href="javascript:void(0)"><strong>CIVIL SERVANTS</strong></a>
+    <a class="nav-link" onclick="civil_servants();" href="javascript:void(0)"><strong>CIVIL SERVANTS</strong></a>
   </li>
+  
   <li class="nav-item">
-    <a class="nav-link active" aria-current="page" onclick="private_sector();" href="javascript:void(0)"><strong>PRIVATE SECTOR</strong></a>
+    <a class="nav-link active" aria-current="page" onclick="collateral_loans();" href="javascript:void(0)"><strong>COLLATERAL BASED</strong></a>
   </li>
-  <li class="nav-item">
-    <a class="nav-link" onclick="auto_loan();" href="javascript:void(0)"><strong>AUTO LOAN</strong></a>
-  </li>
-  <!--
-  <li class="nav-item">
-    <a class="nav-link" onclick="group_loan();" href="javascript:void(0)"><strong>GROUP LOAN</strong></a>
-  </li>
--->
+ 
 </ul>
 
 <hr>
@@ -198,97 +190,7 @@
 
 
 
-<h5 style="color: white;font-weight: bold;">PRIVATE SECTOR</h5>	
-					
-<hr style="background-color: rgb(124, 117, 117);">
-<!--Amount output-->
-<div style="color: white;">How much would you like?</div>
-<br>
-        <div style="font-weight:bold; color:white">K @{{amountoutput}}</div>
-        <!--Amount Input-->
-        <div class="slidecontainer">
-          <input v-model="amountoutput" step="100" type="range" min="200" max="1000" value="500" class="slider" >
-          </div>
-          
-        <!--Period Input-->
-		<div style="color: white;">For how long ?</div>
-		<hr>
-        <div style="font-weight:bold; color: white;">@{{periodoutput}} Month(s)</div>
-        <!--Period Output-->
-         <div class="slidecontainer">
-          <input v-model="periodoutput" type="range" min="1" max="6" value="3" class="slider">
-          </div>
-        
-<hr>
-						<!--Loan Calculator Ends-->
-
-<!--Results amortisation-->	
-		
-		<!--Amount to Pay-->
-		<div style="color: white;font-family:cursive;">Interest Amount : K @{{InterestAmount}}</div>
-		 <!-- Service Fee -->
-	  
-		 <div style="color: aliceblue; font-family:cursive;">Service Fee : K 100 </div>
-		
-		<!--Amount to pay -->
-	  
-	   <div style="color: aliceblue; font-family:cursive;">Total Amount To Pay : K @{{amountToPay}}</div>
-
-	   <!-- EMI -->
-	  
-	   <div style="color: aliceblue; font-family:cursive;">Equated monthly installment (EMI) : K @{{monthly}}</div>
-			<hr>		   
-		
-<hr>
-		<!--End results amortisation-->
-		<span style="color:white"> By clicking on 'Apply for a loan now!' and/or proceeding with this Loan, you have read and accept our <a href="" data-toggle="modal" data-target="#termsPrivate"> terms and conditions</a></span>
-  <br><br>				
-						<button class="site-btn"><a href="{{'private_sector'}}" style="color:white">Apply for a loan now!</a></button>
-					</form>
-				</div>
-			
-		
-<!--End results amortisation - term loan-->
-
-
-
-
-
-
-
-
-
-<!--Loan Calculator For auto loan starts Here-->
-<div id="auto-loan" style="display: none;" class="col-lg-7">
-					
-					<form class="hero-form">
-						
-				<!--Loan tabs starts here -->  
-				
-				<ul class="nav nav-pills">
-  <li class="nav-item">
-    <a class="nav-link" onclick="starter_pack();" href="javascript:void(0)"><strong>CIVIL SERVANTS</strong></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" onclick="private_sector();" href="javascript:void(0)"><strong>PRIVATE SECTOR</strong></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link active" aria-current="page" onclick="auto_loan();" href="javascript:void(0)"><strong>AUTO LOAN</strong></a>
-  </li>
-  <!--
-  <li class="nav-item">
-    <a class="nav-link" onclick="group_loan();" href="javascript:void(0)"><strong>GROUP LOAN</strong></a>
-  </li>
--->
-</ul>
-
-<hr>
-
-				<!--Loan tabs ends here-->
-
-
-
-<h5 style="color: white;font-weight: bold;">Auto Loan</h5>	
+<h5 style="color: white;font-weight: bold;">Collateral Based</h5>	
 					
 <hr style="background-color: rgb(124, 117, 117);">
 <!--Amount output-->
@@ -349,130 +251,23 @@
 
 
 
-<!--
-<div id="group-loan" style="display: none;" class="col-lg-7">
-					
-					<form class="hero-form">
-						
-				  
-				
-				<ul class="nav nav-pills">
-  <li class="nav-item">
-    <a class="nav-link" onclick="starter_pack();" href="javascript:void(0)"><strong>CIVIL SERVENTS</strong></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" onclick="term_loan();" href="javascript:void(0)"><strong>PRIVATE SECTOR</strong></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" onclick="auto_loan();" href="javascript:void(0)"><strong>AUTO LOAN</strong></a>
-  </li>
-  -
-  <li class="nav-item">
-    <a class="nav-link active" aria-current="page" onclick="group_loan();" href="javascript:void(0)"><strong>GROUP LOAN</strong></a>
-  </li>
-</ul>
-
-<hr>
-
-				
-
-
-<h5 style="color: white;font-weight: bold;">GROUP LOAN CALCULATOR</h5>	
-					
-<hr style="background-color: rgb(124, 117, 117);">
-
-<div style="color: white;">How much would you like?</div>
-<br>
-        <div style="font-weight:bold; color:white">K @{{amountoutput}}</div>
-        
-        <div class="slidecontainer">
-          <input v-model="amountoutput" step="1000" type="range" min="6000" max="25000" value="7000" class="slider" >
-          </div>
-          
-
-		  <div style="color: white;">How many are you in your Group?</div>
-<br>
-        <div style="font-weight:bold; color:white"> @{{group_number}}</div>
-        
-        <div class="slidecontainer">
-          <input v-model="group_number" step="1" type="range" min="2" max="5" value="2" class="slider" >
-          </div>
-          
-
-
-
-       
-		<div style="color: white;">For how long ?</div>
-		<hr>
-        <div style="font-weight:bold; color: white;">4 Weeks</div>
-        
-         <div class="slidecontainer">
-          <input type="range" min="4" max="4" value="4" class="slider">
-          </div>
-        
-<hr>
-						
-
-		
-		
-		<div style="color: white;font-family:cursive;">Interest Amount : K @{{InterestAmount}}</div>
-		
-		
-		
-	  
-	   <div style="color: aliceblue; font-family:cursive;">Total Amount To Pay : K @{{amountToPay}}</div>
-
-	   
-	  
-	   <div style="color: aliceblue; font-family:cursive;">Equated <strong>Weekly</strong> installment (EWI) : K @{{weekly}}</div>
-			<hr>		   
-		
-<hr>
-		
-						
-						<button class="site-btn"><a href="https://backend.elianacashxpress.com/auto" style="color:white">Apply for a loan now!</a></button>
-					</form>
-				</div>
-			
-		
--->
-
-
-
-
-
-
 
 
 
 <script> 
-function starter_pack(){
-	document.getElementById('starter-pack').style.display="block";
-	document.getElementById('private-sector').style.display="none";
-	document.getElementById('auto-loan').style.display="none";
-	//document.getElementById('group-loan').style.display="none";
+function civil_servants(){
+	document.getElementById('civil-servant').style.display="block";
+	document.getElementById('collateral-loan').style.display="none";
+	
 }
 
-function private_sector(){
-	document.getElementById('starter-pack').style.display="none";
-	document.getElementById('private-sector').style.display="block";
-	document.getElementById('auto-loan').style.display="none";
-	//document.getElementById('group-loan').style.display="none";
+function collateral_loans(){
+	document.getElementById('civil-servant').style.display="none";
+	document.getElementById('collateral-loan').style.display="block";
+	
 }
 
-function auto_loan(){
-	document.getElementById('starter-pack').style.display="none";
-	document.getElementById('private-sector').style.display="none";
-	document.getElementById('auto-loan').style.display="block";
-	//document.getElementById('group-loan').style.display="none";
-}
 
-function group_loan(){
-	document.getElementById('starter-pack').style.display="none";
-	document.getElementById('private-sector').style.display="none";
-	document.getElementById('auto-loan').style.display="none";
-	//document.getElementById('group-loan').style.display="block";
-}
 
 </script>
 
@@ -557,7 +352,7 @@ function group_loan(){
 	<!-- CTA Section end -->
 	<section class="cta-section set-bg" data-setbg="img/cta-bg.jpg">
 		<div class="container">
-			<h2>Already have a <strong style="color:royalblue">CASHXPRESS</strong> Account?</h2>
+			<h2>Already have a <strong style="color:royalblue">CASH-FINANCIAL</strong> Account?</h2>
 			<h5>If you're returning client you just need to login and Apply.</h5>
 			<a href="{{route('login')}}" class="site-btn sb-dark sb-big">Login</a>
 		</div>
@@ -662,8 +457,8 @@ function group_loan(){
 													<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tem por incididunt ut labore et dolore mag na aliqua.  Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse potenti. Ut gravida mattis magna, non varius lorem sodales nec. In libero orci, ornare non nisl.</p>
 -->
 													<ul>
-							<li style="color:royalblue">+26 0972960400</li>
-							<li style="color:royalblue">info@elianacashxpress.com</li>
+							<li style="color:royalblue">+260974447077</li>
+							<li style="color:royalblue"></li>
 						</ul>
 					</div>
 				</div>
@@ -691,7 +486,7 @@ function group_loan(){
 	<footer class="footer-section">
 		<div class="container">
 			<a href="" class="footer-logo">
-			<h3><span style="color: white;">CASH</span><span style="color:royalblue">XPRESS</span></h3>
+			<h3><span style="color: white;">CASH</span><span style="color:royalblue">FINANCIALS</span></h3>
 			</a>
 			<div class="row">
 				<div class="col-lg-4 col-sm-6">
@@ -699,11 +494,8 @@ function group_loan(){
 						<h2>What we do</h2>
 						<ul>
 							<li><a href="{{'payroll'}}">Civil Servants </a></li>
-							<li><a href="{{'private_sector'}}">Private Sector</a></li>
-							<li><a href="{{'auto'}}">Auto Loans</a></li>
-							<li><a href="">Buy now Pay Later </a></li>
-							<li><a href="">Learn Now Pay Later</a></li>
-							<li><a href="">Order Finance</a></li>
+							<li><a href="{{'auto'}}">Collateral Based</a></li>
+							
 						</ul>
 					</div>
 				</div>
@@ -739,7 +531,7 @@ function group_loan(){
 					<div class="footer-widget">
 						<h2>Site Info</h2>
 						<ul>
-							<li><a href="mailto:info@elianacashxpress.com">Support</a></li>
+							<li><a href="mailto:">Support</a></li>
 							<li><a href="">FAQ</a></li>
 							<li><a href="">Sitemap</a></li>
 							<li><a href="">Privacy policy</a></li>
@@ -750,7 +542,7 @@ function group_loan(){
 			</div>
 			
 			<div class="copyright"><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved <strong>ELIANA-CASHXPRESS</strong>| This website is made powered by <a style="color:royalblue" href="https://elianaconnect.com" target="_blank">Elianaconnect</a>
+Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved <strong>CASH-FINANCIALS</strong>| This website is made powered by <a style="color:royalblue" href="" target="_blank">MACROIT</a>
 <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></div>
 		</div>
 	</footer>
@@ -761,7 +553,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 @include('LoanTerms.web_payroll')
 <!---Terms and conditions for Private Sector--> 
 @include('LoanTerms.web_private')
-<!---Terms and conditions for Auto--> 
+<!---Terms and conditions for Collateral Based--> 
 @include('LoanTerms.web_auto')
 
 

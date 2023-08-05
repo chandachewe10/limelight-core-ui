@@ -46,7 +46,7 @@
 	<!-- Header Section -->
 	<header class="header-section">
 		<a href="{{'/'}}" class="site-logo">
-		<h3><span style="color: white;">CASH</span><span style="color:royalblue">XPRESS</span></h3>
+		<h3><span style="color: white;">CASH</span><span style="color:royalblue">FINANCIALS</span></h3>
 		</a>
 		<nav class="header-nav">
 			<ul class="main-menu">
@@ -58,7 +58,7 @@
 			</ul>
 			<div class="header-right">
 				<a href="#" class="hr-btn"><i class="flaticon-029-telephone-1"></i>Call us now! </a>
-				<div class="hr-btn hr-btn-2">+26 0972960400</div>
+				<div class="hr-btn hr-btn-2">+260974447077</div>
 			</div>
 		</nav>
 	</header>
@@ -83,11 +83,11 @@
 				<div class="col-lg-4">
 					<div class="contact-text">
 						<h2>Get in touch</h2>
-						<p>We strive to respond to all inquiries within 24-48 hours, and we appreciate your patience and understanding as we work to assist you with your needs. Thank you for choosing Eliana CashXpress, and we look forward to hearing from you!. </p>
+						<p>We strive to respond to all inquiries within 24-48 hours, and we appreciate your patience and understanding as we work to assist you with your needs. Thank you for choosing Cash Financials, and we look forward to hearing from you!. </p>
 						<ul>
-							<li><i class="flaticon-032-placeholder"></i>24/27 Manchinchi road, Behind Coptic Hospital, Northmead, Lusaka, Zambia</li>
-							<li><i class="flaticon-029-telephone-1"></i>+260972960400</li>
-							<li><i class="flaticon-025-arroba"></i>info@myeliana.com</li>
+							<li><i class="flaticon-032-placeholder"></i>.................</li>
+							<li><i class="flaticon-029-telephone-1"></i>+260974447077</li>
+							<li><i class="flaticon-025-arroba"></i></li>
 							<li><i class="flaticon-038-wall-clock"></i>Monday - Friday: 08:00 -17:00</li>
 						</ul>
 						<div class="social-links">
@@ -150,7 +150,7 @@
 	<footer class="footer-section">
 		<div class="container">
 			<a href="" class="footer-logo">
-			<h3><span style="color: white;">CASH</span><span style="color:royalblue">XPRESS</span></h3>
+			<h3><span style="color: white;">CASH</span><span style="color:royalblue">FINANCIALS</span></h3>
 			</a>
 			<div class="row">
 				<div class="col-lg-4 col-sm-6">
@@ -158,11 +158,8 @@
 						<h2>What we do</h2>
 						<ul>
 							<li><a href="{{'payroll'}}">Civil Servants </a></li>
-							<li><a href="{{'private_sector'}}">Private Sector</a></li>
-							<li><a href="{{'auto'}}">Auto Loans</a></li>
-							<li><a href="">Buy now Pay Later </a></li>
-							<li><a href="">Learn Now Pay Later</a></li>
-							<li><a href="">Order Finance</a></li>
+							<li><a href="{{'auto'}}">Collateral Based</a></li>
+							
 						</ul>
 					</div>
 				</div>
@@ -198,7 +195,7 @@
 					<div class="footer-widget">
 						<h2>Site Info</h2>
 						<ul>
-							<li><a href="mailto:info@elianacashxpress.com">Support</a></li>
+							<li><a href="mailto:">Support</a></li>
 							<li><a href="">FAQ</a></li>
 							<li><a href="">Sitemap</a></li>
 							<li><a href="">Privacy policy</a></li>
@@ -209,12 +206,11 @@
 			</div>
 			
 			<div class="copyright"><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-			Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved <strong>ELIANA-CASHXPRESS</strong>| This website is made powered by <a style="color:royalblue" href="https://elianaconnect.com" target="_blank">Elianaconnect</a>
+Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved <strong>CASH-FINANCIALS</strong>| This website is made powered by <a style="color:royalblue" href="" target="_blank">MACROIT</a>
 <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></div>
 		</div>
 	</footer>
 	<!-- Footer Section end -->
-	
 	<!--====== Javascripts & Jquery ======-->
 	<script src="{{asset('landing_page/js/jquery-3.2.1.min.js')}}"></script>
 	<script src="{{asset('landing_page/js/bootstrap.min.js')}}"></script>
