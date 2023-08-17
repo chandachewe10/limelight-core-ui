@@ -243,6 +243,6 @@ public function all_users(Request $request){
         $user->delete();
         toast('User has been trashed  successfully!','success');
         return redirect()->back();
-        //
+        
     }
 }

@@ -121,7 +121,7 @@
 
 				<div class="sidebar-cta">
 					<div class="sidebar-cta-content">
-						<strong class="d-inline-block mb-2">Eliana CashXpress</strong>
+						<strong class="d-inline-block mb-2">Cash Financials</strong>
 						<div class="mb-3 text-sm">
 						Our chatbot is designed to help you easily apply for a loan online. Whether you're a civil servant, private sector employee, or looking for an auto loan, our chatbot is here to guide you through the process!
 						</div>

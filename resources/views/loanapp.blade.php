@@ -14,7 +14,7 @@
     <select class="form-control" name="loan_type" id="loan-type" required>
     <option value="">Select Loan Type</option>
       <option value=1>Payroll Based Loan</option>
-      <option value=2>Auto Loans</option>
+      <option value=2>Collateral Loans</option>
       <option value=3>Private Sector Loans</option>
     </select>            
 </div>

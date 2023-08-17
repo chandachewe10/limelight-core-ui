@@ -141,7 +141,7 @@ button:focus{
             <form id="regForm" method="POST" action="{{ route('auto') }}" enctype="multipart/form-data">
              @csrf  
           <center>
-                    <h1 id="register">Auto Loans</h1>
+                    <h1 id="register">Collateral Loans</h1>
                     <h4>Get a Loan From as Low as: </h4>
                    
                         <a href="#" class="btn btn-info btn-lg" style="font-weight:bold;font-size:16px">

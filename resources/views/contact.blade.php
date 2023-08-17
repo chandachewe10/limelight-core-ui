@@ -170,9 +170,9 @@
 							<li><a href="{{route('about_us')}}">About us</a></li>
 							<li><a href="{{'/'}}">Get Started</a></li>
 							<li><a href="{{route('login')}}">Login</a></li>
-							<li><a target="_blank" href="https://myeliana.com">Our Company</a></li>
+							{{-- <li><a target="_blank" href="https://myeliana.com">Our Company</a></li>
 							<li><a target="_blank" href="https://myeliana-insurance-agency.myeliana.com/">Insurance</a></li>
-							<li><a  target="_blank" href="https://elianaconnect.com">Softwares</a></li>
+							<li><a  target="_blank" href="https://elianaconnect.com">Softwares</a></li> --}}
 							
 						</ul>
 					</div>

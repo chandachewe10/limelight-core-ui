@@ -3,12 +3,12 @@
 <head>
 	<title>{{config('app.name')}} | HOME</title>
 	<meta charset="UTF-8">
-	<meta name="description" content="Get affordable and accessible microfinance solutions. We offer low-interest loans for civil servants, private individuals, and auto loans. Our flexible loan products come with competitive rates and personalized customer service to help you achieve your financial goals. Apply online today!">
+	<meta name="description" content="Financial Cash Get affordable and accessible microfinance solutions. We offer low-interest loans for civil servants, private individuals, and auto loans. Our flexible loan products come with competitive rates and personalized customer service to help you achieve your financial goals. Apply online today!">
 	<meta name="keywords" content="Micronfin,Loans,Civil servants loans,Private loans,Autoloans,Low interest rates,Financial services,Microfinance,Quick loans,Personal loans,Business loans,Flexible repayment plans,Fast approval,Customer service.">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	
 	<!-- Favicon -->
-	<link href="{{asset('landing_page/img/apple-touch-icon.png')}}" rel="shortcut icon"/>
+	{{-- <link href="{{asset('landing_page/img/apple-touch-icon.png')}}" rel="shortcut icon"/> --}}
 
 	<!-- Google font -->
 	<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i&display=swap" rel="stylesheet">
@@ -66,7 +66,7 @@
 				<div class="col-lg-5">
 					<div class="hs-text">
 						<h2>Affordabe Loans</h2>
-						<p>Payroll based Loans, Auto loans, Group Loans, Order Finance, Buy now Pay Later and Learn Now Pay Later.</p>
+						<p>Payroll based Loans and Collateral Based Loans.</p>
 						<a href="#" class="site-btn sb-dark">Get Started</a>
 					</div>
 				</div>
@@ -146,7 +146,7 @@
 
         
   
-  <span style="color:white"> By clicking on 'Apply for a loan now!' and/or proceeding with this Loan, you have read and accept our <a href="" data-toggle="modal" data-target="#termsPayroll"> terms and conditions</a></span>
+  <span style="color:white"> By clicking on 'Apply for a loan now!' and/or proceeding with this Loan, you have read and accept our <a href="" data-toggle="modal" data-target="#"> terms and conditions</a></span>
   <br><br>
 		
 
@@ -231,7 +231,7 @@
 		
 <hr>
 		<!--End results amortisation-->
-		<span style="color:white"> By clicking on 'Apply for a loan now!' and/or proceeding with this Loan, you have read and accept our <a href="" data-toggle="modal" data-target="#termsAuto"> terms and conditions</a></span>
+		<span style="color:white"> By clicking on 'Apply for a loan now!' and/or proceeding with this Loan, you have read and accept our <a href="" data-toggle="modal" data-target="#"> terms and conditions</a></span>
   <br><br>		
 						<button class="site-btn"><a href="{{'auto'}}" style="color:white">Apply for a loan now!</a></button>
 					</form>
@@ -325,7 +325,7 @@ function collateral_loans(){
 						</div>
 						<div class="ib-text">
 							<h5>Deposit to Your Account</h5>
-							<p>Once your Loan is approved funds are deposited electronically into your account!</p>
+							<p>Once your Loan is approved, funds are deposited electronically into your account!</p>
 						</div>
 					</div>
 				</div>
@@ -506,9 +506,9 @@ function collateral_loans(){
 							<li><a href="{{route('about_us')}}">About us</a></li>
 							<li><a href="{{'/'}}">Get Started</a></li>
 							<li><a href="{{route('login')}}">Login</a></li>
-							<li><a target="_blank" href="https://myeliana.com">Our Company</a></li>
-							<li><a target="_blank" href="https://myeliana-insurance-agency.myeliana.com/">Insurance</a></li>
-							<li><a  target="_blank" href="https://elianaconnect.com">Softwares</a></li>
+							<li><a target="_blank" href="">Our Company</a></li>
+							{{-- <li><a target="_blank" href="">Insurance</a></li>
+							<li><a  target="_blank" href="https://elianaconnect.com">Softwares</a></li> --}}
 							
 						</ul>
 					</div>
