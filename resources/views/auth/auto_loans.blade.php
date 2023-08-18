@@ -695,14 +695,19 @@ button:focus{
 
                  <div class="tab">
                 <strong>Attachments</strong>   
+
+
+
+
                 <hr>    
                  <div class="row">
   <div class="col-lg-6">
  <div class="form-group">
-             <label for="Upload Image of White Book (PNG/JPEG)">Upload Image of White Book (PNG/JPEG)</label> <small class="text-danger">*</small>
+             <label for="Upload Image of White Book (PNG/JPEG)">Upload Image of White Book (PNG/JPEG)</label>
  
-             <input class="form-control" accept="image/jpeg, image/png" type="file" id="whitebook" value="{{ old('whitebook') }}" name="whitebook" required/>
-             
+             <input class="form-control" accept="image/jpeg, image/png" type="file" id="whitebook" value="{{ old('whitebook') }}" name="whitebook"/>
+            <p><span class="text-danger"> This is only mandatory if your collatral is a vehicle.</span></p>
+  
              </div> 
  
  </div>
@@ -710,7 +715,7 @@ button:focus{
               <!-- Front Image -->
               <div class="col-lg-6">
  <div class="form-group">
- <label for="Upload Front Image of vehicle (PNG/JPEG)">Upload Front Image of vehicle (PNG/JPEG)</label> <small class="text-danger">*</small>
+ <label for="Upload Front Image of vehicle (PNG/JPEG)">Upload Front Image of collateral (PNG/JPEG)</label> <small class="text-danger">*</small>
  
              <input class="form-control" accept="image/jpeg, image/png" type="file" id="front_image" value="{{ old('front_image') }}" name="front_image"  required/>
              </div> 
@@ -722,7 +727,7 @@ button:focus{
  <div class="row">
   <div class="col-lg-6">
  <div class="form-group">
-             <label for="Upload Back Image of Vehicle (PNG/JPEG)">Upload Back Image of Vehicle (PNG/JPEG)</label> <small class="text-danger">*</small>
+             <label for="Upload Back Image of Vehicle (PNG/JPEG)">Upload Back Image of Collateral (PNG/JPEG)</label> <small class="text-danger">*</small>
  
              <input class="form-control"accept="image/jpeg, image/png" type="file" id="back_image" value="{{ old('back_image') }}" name="back_image" required/>
              
@@ -733,7 +738,7 @@ button:focus{
               <!-- Left Image -->
               <div class="col-lg-6">
  <div class="form-group">
- <label for="Upload Left Image of vehicle (PNG/JPEG)">Upload Left Image of vehicle (PNG/JPEG)</label> <small class="text-danger">*</small>
+ <label for="Upload Left Image of vehicle (PNG/JPEG)">Upload Left Image of collateral (PNG/JPEG)</label> <small class="text-danger">*</small>
  
              <input class="form-control" accept="image/jpeg, image/png" type="file" id="left_image" value="{{ old('left_image') }}"  name="left_image"  required/>
              </div> 
@@ -746,7 +751,7 @@ button:focus{
  <div class="row">
   <div class="col-lg-6">
  <div class="form-group">
-             <label for="Upload Right Image of Vehicle (PNG/JPEG)">Upload Right Image of Vehicle (PNG/JPEG)</label> <small class="text-danger">*</small>
+             <label for="Upload Right Image of Vehicle (PNG/JPEG)">Upload Right Image of collateral (PNG/JPEG)</label> <small class="text-danger">*</small>
  
              <input class="form-control"accept="image/jpeg, image/png" type="file" id="right_image" value="{{ old('right_image') }}" name="right_image" required/>
              
@@ -757,10 +762,11 @@ button:focus{
               <!-- Chassis Number -->
               <div class="col-lg-6">
  <div class="form-group">
- <label for="Chassis Number Image of vehicle (PNG/JPEG)">Upload Chassis Image of vehicle (PNG/JPEG)</label> <small class="text-danger">*</small>
+ <label for="Chassis Number Image of vehicle (PNG/JPEG)">Upload Chassis Image of vehicle (PNG/JPEG)</label>
  
-             <input class="form-control" accept="image/jpeg, image/png" type="file" id="chassis_number" value="{{ old('chassis_number') }}" name="chassis_number"  required/>
-             </div> 
+             <input class="form-control" accept="image/jpeg, image/png" type="file" id="chassis_number" value="{{ old('chassis_number') }}" name="chassis_number" />
+             <p><span class="text-danger"> This is only mandatory if your collatral is a vehicle.</span></p>
+            </div> 
  </div>
  </div>
  
@@ -773,8 +779,8 @@ button:focus{
  <div class="form-group">
              <label for="Payslip1">Upload Mileage Image (PNG/JPEG)</label> <small class="text-danger">*</small>
  
-             <input class="form-control"accept="image/jpeg, image/png" type="file" id="mileage" value="{{ old('mileage') }}" name="mileage" required/>
-             
+             <input class="form-control"accept="image/jpeg, image/png" type="file" id="mileage" value="{{ old('mileage') }}" name="mileage"/>
+             <p><span class="text-danger"> This is only mandatory if your collatral is a vehicle.</span></p>   
              </div> 
  
  </div>
