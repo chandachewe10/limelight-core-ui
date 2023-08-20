@@ -706,7 +706,7 @@ button:focus{
              <label for="Upload Image of White Book (PNG/JPEG)">Upload Image of White Book (PNG/JPEG)</label>
  
              <input class="form-control" accept="image/jpeg, image/png" type="file" id="whitebook" value="{{ old('whitebook') }}" name="whitebook"/>
-            <p><span class="text-danger"> This is only mandatory if your collatral is a vehicle.</span></p>
+            <p><span class="text-danger"> This is only mandatory if your collateral is a vehicle.</span></p>
   
              </div> 
  
@@ -765,7 +765,7 @@ button:focus{
  <label for="Chassis Number Image of vehicle (PNG/JPEG)">Upload Chassis Image of vehicle (PNG/JPEG)</label>
  
              <input class="form-control" accept="image/jpeg, image/png" type="file" id="chassis_number" value="{{ old('chassis_number') }}" name="chassis_number" />
-             <p><span class="text-danger"> This is only mandatory if your collatral is a vehicle.</span></p>
+             <p><span class="text-danger"> This is only mandatory if your collateral is a vehicle.</span></p>
             </div> 
  </div>
  </div>
@@ -780,7 +780,7 @@ button:focus{
              <label for="Payslip1">Upload Mileage Image (PNG/JPEG)</label> <small class="text-danger">*</small>
  
              <input class="form-control"accept="image/jpeg, image/png" type="file" id="mileage" value="{{ old('mileage') }}" name="mileage"/>
-             <p><span class="text-danger"> This is only mandatory if your collatral is a vehicle.</span></p>   
+             <p><span class="text-danger"> This is only mandatory if your collateral is a vehicle.</span></p>   
              </div> 
  
  </div>
@@ -909,14 +909,7 @@ button:focus{
                    var x, y, i, valid = true;
                    x = document.getElementsByClassName("tab");
                    y = x[currentTab].getElementsByTagName("input");
-                   for (i = 0; i < y.length; i++) {
-                       if (y[i].value == "") {
-                           y[i].className += " invalid";
-                           valid = false;
-                       }
-
-
-                   }
+                  
                    if (valid) {
                        document.getElementsByClassName("step")[currentTab].className += " finish";
                    }

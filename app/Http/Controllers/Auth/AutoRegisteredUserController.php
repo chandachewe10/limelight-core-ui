@@ -71,20 +71,20 @@ class AutoRegisteredUserController extends Controller
             'nextofkin_number' => ['required', 'string'],
             'nextofkin_address' => ['required', 'string','max:255'],
             'next_of_kin_relationship' => ['required', 'string','max:255'],
-            'whitebook' => ['required', 'mimes:png,jpeg','max:10200','max:10200'], //10mb Max
+            'whitebook' => ['nullable', 'mimes:png,jpeg','max:10200','max:10200'], //10mb Max
             'front_image' => ['required', 'mimes:png,jpeg','max:10200'],
             'back_image' => ['required', 'mimes:png,jpeg','max:10200'],
             'right_image' => ['required', 'mimes:png,jpeg','max:10200'],
             'left_image' => ['required', 'mimes:png,jpeg','max:10200'],
-            'chassis_number' => ['required', 'mimes:png,jpeg','max:10200'],
-            'mileage' => ['required', 'mimes:png,jpeg','max:10200'],
+            'chassis_number' => ['nullable', 'mimes:png,jpeg','max:10200'],
+            'mileage' => ['nullable', 'mimes:png,jpeg','max:10200'],
             'bank_statement' => ['required', 'mimes:pdf','max:10200'],
             'passport_photo' => ['required', 'mimes:png,jpeg','max:10200'],
             'nrc_file' => ['required', 'mimes:pdf','max:10200'],
             'password' => ['required', 'confirmed',Rules\Password::defaults()],
         ],
         [
-            'loan_amt.max' => 'Loan amount for auto loans cannot exceed K25000 for first-time clients.',
+            'loan_amt.max' => 'Loan amount for collateral loans cannot exceed K25000 for first-time clients.',
             'dob.before' => 'The date of birth must be before 1st January 2005',
 			'email.unique' => "You are already a client, just Log In and apply.",
 			'phone.unique' => 'Only first time clients needs to do this. Returning clients just needs to log in and apply',
@@ -174,6 +174,29 @@ elseif (web_loan_application::where('employee_id',"=",$user->employee_id)->exist
 
 else{
 
+    // Check attachments for optional Files
+    if ($request->hasFile('whitebook')){
+        $white_book = $request->whitebook->store('whitebooks');
+    }
+    else{
+        $white_book = '';  
+    }
+    if ($request->hasFile('mileage_images')){
+        $mileage_images = $request->whitebook->store('mileage_images');
+    }
+    else{
+        $mileage_images = '';   
+    }
+    if ($request->hasFile('chassis_number')){
+        $chassis_number = $request->whitebook->store('chassis_number');
+    }
+    else{
+        $chassis_number = '';   
+    }
+
+   
+
+
  $loan_application= new web_loan_application;
  $loan_application->loan_type = 2;// $request->loan_type;
  $loan_application->employee_id = $user->employee_id;
@@ -188,13 +211,13 @@ else{
  $loan_application->mobile_money_number = $request->mobile_money_number;
  $loan_application->mobile_monney_name = $request->momo_name;
  $loan_application->loan_number = $loannumber;
- $loan_application->whitebook = $request->whitebook->store('whitebooks');
+ $loan_application->whitebook =  $whitebook;
  $loan_application->front_image = $request->front_image->store('front_images');
  $loan_application->back_image = $request->back_image->store('back_images');
  $loan_application->left_image = $request->left_image->store('left_images');
  $loan_application->right_image = $request->right_image->store('right_images');
- $loan_application->chassis_number = $request->chassis_number->store('chassis_number_images');
- $loan_application->mileage = $request->mileage->store('mileage_images');
+ $loan_application->chassis_number =  $chassis_number;
+ $loan_application->mileage = $mileage_images;
  $loan_application->bank_statement = $request->bank_statement->store('bank_statement');
  $loan_application->approved = 0;
  $loan_application->due_date = Carbon::now()->addMonths($request->tenure_months)->format('d-m-Y');
