@@ -46,7 +46,7 @@
 	<!-- Header Section -->
 	<header class="header-section">
 		<a href="{{'/'}}" class="site-logo">
-		<h3><span style="color: white;">CASH</span><span style="color:royalblue">FINANCIALS</span></h3>
+		<h3><span style="color: white;">DEBIT</span><span style="color:rgb(230, 216, 25)">FINANCIALS</span></h3>
 		</a>
 		<nav class="header-nav">
 			<ul class="main-menu">
@@ -83,7 +83,7 @@
 				<div class="col-lg-4">
 					<div class="contact-text">
 						<h2>Get in touch</h2>
-						<p>We strive to respond to all inquiries within 24-48 hours, and we appreciate your patience and understanding as we work to assist you with your needs. Thank you for choosing Cash Financials, and we look forward to hearing from you!. </p>
+						<p>We strive to respond to all inquiries within 24-48 hours, and we appreciate your patience and understanding as we work to assist you with your needs. Thank you for choosing DEBIT Financials, and we look forward to hearing from you!. </p>
 						<ul>
 							<li><i class="flaticon-032-placeholder"></i>.................</li>
 							<li><i class="flaticon-029-telephone-1"></i>+260974447077</li>
@@ -150,7 +150,7 @@
 	<footer class="footer-section">
 		<div class="container">
 			<a href="" class="footer-logo">
-			<h3><span style="color: white;">CASH</span><span style="color:royalblue">FINANCIALS</span></h3>
+			<h3><span style="color: white;">DEBIT</span><span style="color:rgb(230, 216, 25)">FINANCIALS</span></h3>
 			</a>
 			<div class="row">
 				<div class="col-lg-4 col-sm-6">
@@ -206,7 +206,7 @@
 			</div>
 			
 			<div class="copyright"><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved <strong>CASH-FINANCIALS</strong>| This website is made powered by <a style="color:royalblue" href="" target="_blank">MACROIT</a>
+Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved <strong>DEBIT-FINANCIALS</strong>| This website is made powered by <a style="color:rgb(230, 216, 25)" href="" target="_blank">MACROIT</a>
 <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></div>
 		</div>
 	</footer>

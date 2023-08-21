@@ -39,7 +39,8 @@ class AutoRegisteredUserController extends Controller
      */
     public function store(Request $request)
     {
-               
+           
+        // dd($request);
         $request->validate([
             'loan_amt' => ['required', 'numeric','max:25000'],
             'tenure_months' => ['required', 'numeric'],
@@ -182,13 +183,13 @@ else{
         $white_book = '';  
     }
     if ($request->hasFile('mileage_images')){
-        $mileage_images = $request->whitebook->store('mileage_images');
+        $mileage_images = $request->mileage_images->store('mileage_images');
     }
     else{
         $mileage_images = '';   
     }
     if ($request->hasFile('chassis_number')){
-        $chassis_number = $request->whitebook->store('chassis_number');
+        $chassis_number = $request->chassis_number->store('chassis_number');
     }
     else{
         $chassis_number = '';   
@@ -211,7 +212,7 @@ else{
  $loan_application->mobile_money_number = $request->mobile_money_number;
  $loan_application->mobile_monney_name = $request->momo_name;
  $loan_application->loan_number = $loannumber;
- $loan_application->whitebook =  $whitebook;
+ $loan_application->whitebook =  $white_book;
  $loan_application->front_image = $request->front_image->store('front_images');
  $loan_application->back_image = $request->back_image->store('back_images');
  $loan_application->left_image = $request->left_image->store('left_images');

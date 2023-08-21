@@ -41,7 +41,7 @@
 	<!-- Header Section -->
 	<header class="header-section">
 		<a href="{{'/'}}" class="site-logo">
-		<h3><span style="color: white;">CASH</span><span style="color:royalblue">FINANCIALS</span></h3>
+		<h3><span style="color: white;">Debit</span><span style="color:rgb(230, 216, 25)">FINANCIALS</span></h3>
 		</a>
 		<nav class="header-nav">
 			<ul class="main-menu">
@@ -115,10 +115,10 @@
         <!--Period Input-->
 		<div style="color: white;">For how long ?</div>
 		<hr>
-        <div style="font-weight:bold; color: white;">@{{periodoutput}} Month(s)</div>
+        <div style="font-weight:bold; color: white;">@{{periodoutput}} Week(s)</div>
         <!--Period Output-->
          <div class="slidecontainer">
-          <input v-model="periodoutput" type="range" min="1" max="6" value="2" class="slider">
+          <input v-model="periodoutput" type="range" min="1" max="4" value="2" class="slider">
           </div>
         
 <hr>
@@ -127,18 +127,18 @@
 <!--Results amortisation-->	
 		
 		<!--Amount to Pay-->
-		<div style="color: white;font-family:cursive;">Interest Amount : K @{{InterestAmount}}</div>
+		<div style="color: white;">Interest Amount : K @{{InterestAmount}}</div>
 		
 		 <!-- Service Fee -->
 	  
-		 <div style="color: aliceblue; font-family:cursive;">Service Fee : K 100 </div>
+		 {{-- <div style="color: aliceblue;">Service Fee : K 100 </div> --}}
 		<!--Amount to pay -->
 	  
-	   <div style="color: aliceblue; font-family:cursive;">Total Amount To Pay : K @{{amountToPay}}</div>
+	   <div style="color: aliceblue;">Total Amount To Pay : K @{{amountToPay}}</div>
 
 	   <!-- EMI -->
 	  
-	   <div style="color: aliceblue; font-family:cursive;">Equated monthly installment (EMI) : K @{{monthly}}</div>
+	   <div style="color: aliceblue;">Equated weekly installment (EWI) : K @{{weekly}}</div>
 			<hr>		   
 		
 <hr>
@@ -199,16 +199,16 @@
         <div style="font-weight:bold; color:white">K @{{amountoutput}}</div>
         <!--Amount Input-->
         <div class="slidecontainer">
-          <input v-model="amountoutput" step="1000" type="range" min="6000" max="25000" value="7000" class="slider" >
+          <input v-model="amountoutput" step="1000" type="range" min="200" max="7000" value="3500" class="slider" >
           </div>
           
         <!--Period Input-->
 		<div style="color: white;">For how long ?</div>
 		<hr>
-        <div style="font-weight:bold; color: white;">@{{periodoutput}} Month(s)</div>
+        <div style="font-weight:bold; color: white;">@{{periodoutput}} Week(s)</div>
         <!--Period Output-->
          <div class="slidecontainer">
-          <input v-model="periodoutput" type="range" min="1" max="6" value="4" class="slider">
+          <input v-model="periodoutput" type="range" min="1" max="4" value="3" class="slider">
           </div>
         
 <hr>
@@ -226,7 +226,7 @@
 
 	   <!-- EMI -->
 	  
-	   <div style="color: aliceblue; font-family:cursive;">Equated monthly installment (EMI) : K @{{monthly}}</div>
+	   <div style="color: aliceblue; font-family:cursive;">Equated weekly installment (EWI) : K @{{weekly}}</div>
 			<hr>		   
 		
 <hr>
@@ -352,7 +352,7 @@ function collateral_loans(){
 	<!-- CTA Section end -->
 	<section class="cta-section set-bg" data-setbg="img/cta-bg.jpg">
 		<div class="container">
-			<h2>Already have a <strong style="color:royalblue">CASH-FINANCIAL</strong> Account?</h2>
+			<h2>Already have a <strong style="color:rgb(230, 216, 25)">Account?</strong> </h2>
 			<h5>If you're returning client you just need to login and Apply.</h5>
 			<a href="{{route('login')}}" class="site-btn sb-dark sb-big">Login</a>
 		</div>
@@ -457,8 +457,8 @@ function collateral_loans(){
 													<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tem por incididunt ut labore et dolore mag na aliqua.  Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse potenti. Ut gravida mattis magna, non varius lorem sodales nec. In libero orci, ornare non nisl.</p>
 -->
 													<ul>
-							<li style="color:royalblue">+260974447077</li>
-							<li style="color:royalblue"></li>
+							<li style="color:rgb(230, 216, 25)">+260974447077</li>
+							<li style="color:rgb(230, 216, 25)"></li>
 						</ul>
 					</div>
 				</div>
@@ -486,7 +486,7 @@ function collateral_loans(){
 	<footer class="footer-section">
 		<div class="container">
 			<a href="" class="footer-logo">
-			<h3><span style="color: white;">CASH</span><span style="color:royalblue">FINANCIALS</span></h3>
+			<h3><span style="color: white;">Debit</span><span style="color:rgb(230, 216, 25)">FINANCIALS</span></h3>
 			</a>
 			<div class="row">
 				<div class="col-lg-4 col-sm-6">
@@ -542,7 +542,7 @@ function collateral_loans(){
 			</div>
 			
 			<div class="copyright"><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved <strong>CASH-FINANCIALS</strong>| This website is made powered by <a style="color:royalblue" href="" target="_blank">MACROIT</a>
+Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved <strong>Debit-FINANCIALS</strong>| This website is made powered by <a style="color:royalblue" href="" target="_blank">MACROIT</a>
 <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></div>
 		</div>
 	</footer>
