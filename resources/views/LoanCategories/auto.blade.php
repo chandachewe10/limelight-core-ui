@@ -16,15 +16,14 @@
 
             <!-- Tenure Months -->
 <div class="mt-4">
-            <label for="How Many Months">How Many Months</label> <small class="text-danger">*</small>
+            <label for="How Many Months">How Many Weeks</label> <small class="text-danger">*</small>
 <!--Show the number of months to the user--> 
 <select class="block mt-1 w-full" onchange="calculateEMI()" value="{{ old('tenure_months') }}" name="tenure_months" id="months" required>
-  <option value=1>1 Month </option>
-  <option value=2>2 Months</option>
-  <option value=3>3 Months</option>
-  <option value=4>4 Months</option>
-  <option value=5>5 Months</option>
-  <option value=6>6 Months </option>
+  <option value=1>1 Week </option>
+  <option value=2>2 Weeks</option>
+  <option value=3>3 Weeks</option>
+  <option value=4>4 Weeks</option>
+ 
  </select>
 </div> 
 
@@ -63,13 +62,13 @@
 
              <!-- EMI -->
 <div class="mt-4">
-<label for="EMI">EMI</label> <small class="text-danger">*</small>
+<label for="EMI">EWI</label> <small class="text-danger">*</small>
             
             <x-input class="block mt-1 w-full" type="number" id="emi" value="{{ old('emi') }}"  name="emi"  readonly/>
             </div> 
           
 <!--Loan Percent-->  
-<x-input id="loan_percent" class="block mt-1 w-full" type="hidden" id="hidden" value="12.75"  id="loan_percent" readonly/>
+<x-input id="loan_percent" class="block mt-1 w-full" type="hidden" id="hidden" value="10"  id="loan_percent" readonly/>
 
 
 <!-- Asset Name  -->
@@ -132,10 +131,10 @@
             <div class="row">
   <div class="col-lg-6">
  <div class="form-group">
-             <label for="Upload Image of White Book (PNG/JPEG)">Upload Image of White Book (PNG/JPEG)</label> <small class="text-danger">*</small>
+             <label for="Upload Image of White Book (PNG/JPEG)">Upload Image of White Book (PNG/JPEG)</label>
  
-             <input class="form-control" value="{{ old('whitebook') }}" accept="image/jpeg, image/png" type="file" id="whitebook" name="whitebook" required/>
-             
+             <input class="form-control" value="{{ old('whitebook') }}" accept="image/jpeg, image/png" type="file" id="whitebook" name="whitebook"/>
+             <small class="text-danger">We only require this when your collateral is a vehicle.</small>  
              </div> 
  
  </div>
@@ -143,7 +142,7 @@
               <!-- Front Image -->
               <div class="col-lg-6">
  <div class="form-group">
- <label for="Upload Front Image of vehicle (PNG/JPEG)">Upload Front Image of vehicle (PNG/JPEG)</label> <small class="text-danger">*</small>
+ <label for="Upload Front Image of vehicle (PNG/JPEG)">Upload Front Image of collateral (PNG/JPEG)</label> <small class="text-danger">*</small>
  
              <input class="form-control" accept="image/jpeg, image/png" type="file" id="front_image" value="{{ old('front_image') }}" name="front_image"  required/>
              </div> 
@@ -155,7 +154,7 @@
  <div class="row">
   <div class="col-lg-6">
  <div class="form-group">
-             <label for="Upload Back Image of Vehicle (PNG/JPEG)">Upload Back Image of Vehicle (PNG/JPEG)</label> <small class="text-danger">*</small>
+             <label for="Upload Back Image of Vehicle (PNG/JPEG)">Upload Back Image of collateral (PNG/JPEG)</label> <small class="text-danger">*</small>
  
              <input class="form-control"accept="image/jpeg, image/png" type="file" value="{{ old('back_image') }}" id="back_image" name="back_image" required/>
              
@@ -166,7 +165,7 @@
               <!-- Left Image -->
               <div class="col-lg-6">
  <div class="form-group">
- <label for="Upload Left Image of vehicle (PNG/JPEG)">Upload Left Image of vehicle (PNG/JPEG)</label> <small class="text-danger">*</small>
+ <label for="Upload Left Image of vehicle (PNG/JPEG)">Upload Left Image of collateral (PNG/JPEG)</label> <small class="text-danger">*</small>
  
              <input class="form-control" accept="image/jpeg, image/png" type="file" value="{{ old('left_image') }}" id="left_image"  name="left_image"  required/>
              </div> 
@@ -179,7 +178,7 @@
  <div class="row">
   <div class="col-lg-6">
  <div class="form-group">
-             <label for="Upload Right Image of Vehicle (PNG/JPEG)">Upload Right Image of Vehicle (PNG/JPEG)</label> <small class="text-danger">*</small>
+             <label for="Upload Right Image of Vehicle (PNG/JPEG)">Upload Right Image of collateral (PNG/JPEG)</label> <small class="text-danger">*</small>
  
              <input class="form-control"accept="image/jpeg, image/png" type="file" id="right_image" value="{{ old('right_image') }}" name="right_image" required/>
              
@@ -190,10 +189,11 @@
               <!-- Chassis Number -->
               <div class="col-lg-6">
  <div class="form-group">
- <label for="Chassis Number Image of vehicle (PNG/JPEG)">Upload Chassis Number Image of vehicle (PNG/JPEG)</label> <small class="text-danger">*</small>
+ <label for="Chassis Number Image of vehicle (PNG/JPEG)">Upload Chassis Number Image of vehicle (PNG/JPEG)</label> 
  
-             <input class="form-control" accept="image/jpeg, image/png" type="file" id="chassis_number" value="{{ old('chassis_number') }}" name="chassis_number"  required/>
-             </div> 
+             <input class="form-control" accept="image/jpeg, image/png" type="file" id="chassis_number" value="{{ old('chassis_number') }}" name="chassis_number"/>
+             <small class="text-danger">We only require this when your collateral is a vehicle.</small>  
+            </div> 
  </div>
  </div>
  
@@ -206,8 +206,8 @@
  <div class="form-group">
              <label for="Payslip1">Upload Mileage Image (PNG/JPEG)</label> <small class="text-danger">*</small>
  
-             <input class="form-control"accept="image/jpeg, image/png" type="file" id="mileage" value="{{ old('mileage') }}" name="mileage" required/>
-             
+             <input class="form-control"accept="image/jpeg, image/png" type="file" id="mileage" value="{{ old('mileage') }}" name="mileage"/>
+             <small class="text-danger">We only require this when your collateral is a vehicle.</small>   
              </div> 
  
  </div>

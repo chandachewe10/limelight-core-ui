@@ -27,10 +27,10 @@ public function active_loans(Request $request){
             })  
              ->addColumn('loan_type', function($data){
                 if($data->loan_type == 1){
-                    return "PAYROLL BASED LOAN";
+                    return "CIVIL SERVANTS LOAN";
                 }
                 elseif($data->loan_type == 2){
-                    return "AUTO LOAN";
+                    return "COLLATERAL LOAN";
                 }
                 else{
                     return "PRIVATE SECTOR LOAN";    

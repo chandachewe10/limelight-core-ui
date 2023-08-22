@@ -145,7 +145,7 @@ button:focus{
                     <h4>Get a Loan From as Low as: </h4>
                    
                         <a href="#" class="btn btn-info btn-lg" style="font-weight:bold;font-size:16px">
-                            <span class="glyphicon glyphicon-circle-arrow-right"></span> K1000
+                            <span class="glyphicon glyphicon-circle-arrow-right"></span> K200
                           </a>
                     
                    

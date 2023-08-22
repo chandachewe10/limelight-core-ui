@@ -15,7 +15,7 @@
     <option value="">Select Loan Type</option>
       <option value=1>Payroll Based Loan</option>
       <option value=2>Collateral Loans</option>
-      <option value=3>Private Sector Loans</option>
+      {{-- <option value=3>Private Sector Loans</option> --}}
     </select>            
 </div>
 
@@ -32,10 +32,10 @@
   </div>
 
 
-  <div id="private-sector-loans" style="display: none;">
+  {{-- <div id="private-sector-loans" style="display: none;">
     <!-- Content to show when Private Sector Loans is selected -->
     @include('LoanCategories.private_sector')
-  </div>
+  </div> --}}
   
  
   
@@ -44,18 +44,18 @@
 
 <script>
   $('#loan-type').on('change', function() {
-    if ($(this).val() == 3) {
-      $('#private-sector-loans').show();
-      $('#payroll-loans').hide();
-      $('#auto-loans').hide();
-    }
+    // if ($(this).val() == 3) {
+    //   $('#private-sector-loans').show();
+    //   $('#payroll-loans').hide();
+    //   $('#auto-loans').hide();
+    // }
     if ($(this).val() == 2) {
       $('#auto-loans').show();
-      $('#private-sector-loans').hide();
+      // $('#private-sector-loans').hide();
       $('#payroll-loans').hide();    
     } 
     if ($(this).val() == 1) {
-      $('#private-sector-loans').hide();
+      // $('#private-sector-loans').hide();
       $('#payroll-loans').show();
       $('#auto-loans').hide();
     }

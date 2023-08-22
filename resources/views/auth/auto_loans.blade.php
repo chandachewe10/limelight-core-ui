@@ -777,7 +777,7 @@ button:focus{
  <div class="row">
   <div class="col-lg-6">
  <div class="form-group">
-             <label for="Payslip1">Upload Mileage Image (PNG/JPEG)</label> <small class="text-danger">*</small>
+             <label for="Payslip1">Upload Mileage Image (PNG/JPEG)</label>
  
              <input class="form-control"accept="image/jpeg, image/png" type="file" id="mileage" value="{{ old('mileage') }}" name="mileage"/>
              <p><span class="text-danger"> This is only mandatory if your collateral is a vehicle.</span></p>   
