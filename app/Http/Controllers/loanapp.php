@@ -686,41 +686,41 @@ public function approve(Request $request){
     ## If Loan Application has been approved successfully
 
     
-// Compile the loan agreement form  
-$hold_loan = web_loan_application::where('loan_number',"=",$request->loan_number)->first(); 
-$applicant = reg_employee_mst::find($hold_loan->employee_id);
-$rep = auth()->user()->firstname. ' '.auth()->user()->lastname;
+// // Compile the loan agreement form  
+// $hold_loan = web_loan_application::where('loan_number',"=",$request->loan_number)->first(); 
+// $applicant = reg_employee_mst::find($hold_loan->employee_id);
+// $rep = auth()->user()->firstname. ' '.auth()->user()->lastname;
 
 
-// Compile Loan Agreement if Signature Exists For Both Client and Company Represantative
-if ($applicant->hasBeenSigned() && auth()->user()->hasBeenSigned()) { 
+// // Compile Loan Agreement if Signature Exists For Both Client and Company Represantative
+// if ($applicant->hasBeenSigned() && auth()->user()->hasBeenSigned()) { 
 
 
-  // Loan Agreement For Private or Civil Servants
+//   // Loan Agreement For Private or Civil Servants
  
-if($loan_applications->loan_type == 1 || $loan_applications->loan_type == 3){
-$pdf = Pdf::loadView('LoanTerms.company_payroll', compact('hold_loan','applicant','rep'))
-->setOptions(['defaultFont' => 'sans-serif','isRemoteEnabled' => true]);
-$attachment = $pdf->output();
+// if($loan_applications->loan_type == 1 || $loan_applications->loan_type == 3){
+// $pdf = Pdf::loadView('LoanTerms.company_payroll', compact('hold_loan','applicant','rep'))
+// ->setOptions(['defaultFont' => 'sans-serif','isRemoteEnabled' => true]);
+// $attachment = $pdf->output();
 
-$fileName = $request->loan_number.'.pdf';
+// $fileName = $request->loan_number.'.pdf';
 
-Storage::disk("loan_agreement_forms")->put('FORMS/'.$fileName, $attachment);
-}
+// Storage::disk("loan_agreement_forms")->put('FORMS/'.$fileName, $attachment);
+// }
 
 
-// Loan Agreement For Auto Loans
+// // Loan Agreement For Auto Loans
  
-if($loan_applications->loan_type == 2){
-    $pdf = Pdf::loadView('LoanTerms.company_auto', compact('hold_loan','applicant','rep'))
-    ->setOptions(['defaultFont' => 'sans-serif','isRemoteEnabled' => true]);
-    $attachment = $pdf->output();
+// if($loan_applications->loan_type == 2){
+//     $pdf = Pdf::loadView('LoanTerms.company_auto', compact('hold_loan','applicant','rep'))
+//     ->setOptions(['defaultFont' => 'sans-serif','isRemoteEnabled' => true]);
+//     $attachment = $pdf->output();
     
-    $fileName = $request->loan_number.'.pdf';
+//     $fileName = $request->loan_number.'.pdf';
     
-    Storage::disk("loan_agreement_forms")->put('FORMS/'.$fileName, $attachment);
-    }
-}
+//     Storage::disk("loan_agreement_forms")->put('FORMS/'.$fileName, $attachment);
+//     }
+// }
 
 ## Send Email Notification to the user together with the loan number
     ## If Loan Application has been approved successfully
@@ -730,15 +730,18 @@ if($loan_applications->loan_type == 2){
     $email_notification->notify(new approve($loan_number,$loan_applicant_name));
 
 
-    if (!$applicant->hasBeenSigned()) { 
-     toast('Loan Approved with no Agreement Form. Cause there is no signature for applicant','success');
-     return redirect()->route('reviewed_loans');  
-    }
+    toast('Loan Approved. Applicant Notified Via Email','success');
+    return redirect()->route('reviewed_loans');  
 
-    if ($applicant->hasBeenSigned()) { 
-        toast('Loan Approved with Agreement Form. Applicant Notified Via Email','success');
-        return redirect()->route('reviewed_loans');  
-       }
+    // if (!$applicant->hasBeenSigned()) { 
+    //  toast('Loan Approved with no Agreement Form. Cause there is no signature for applicant','success');
+    //  return redirect()->route('reviewed_loans');  
+    // }
+
+    // if ($applicant->hasBeenSigned()) { 
+    //     toast('Loan Approved with Agreement Form. Applicant Notified Via Email','success');
+    //     return redirect()->route('reviewed_loans');  
+    //    }
     }
 
 elseif($request->admin_decision == 'no'){

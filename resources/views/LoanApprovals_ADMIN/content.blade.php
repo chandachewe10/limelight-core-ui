@@ -63,7 +63,7 @@ $user = \App\Models\reg_employee_mst::find($loan_status->user_id);
     <tr>
       <td>{{$loan_applications->loan_amount ?? ''}}</td>
       <td>{{$loan_applications->months ?? ''}}</td>
-      <td>PAYROLL</td>
+      <td>CIVIL SERVANT</td>
       <td>{{$loan_applications->loan_number ?? ''}}</td>
      
       <td>
@@ -116,7 +116,7 @@ $user = \App\Models\reg_employee_mst::find($loan_status->user_id);
     <tr>
       <td>{{$loan_applications->loan_amount ?? ''}}</td>
       <td>{{$loan_applications->months ?? ''}}</td>
-      <td>AUTO</td>
+      <td>COLLATERAL</td>
       <td>{{$loan_applications->loan_number ?? ''}}</td>
       <td>{{$loan_applications->asset_name ?? ''}}</td>
       <td>{{$loan_applications->asset_estimate ?? ''}}</td>
@@ -134,15 +134,28 @@ $user = \App\Models\reg_employee_mst::find($loan_status->user_id);
         </td>
         @if($loan_applications)
         <td>
-        <a href="{{asset('attatchments_loans/'.$loan_applications->front_image)}}">WhiteBook</a><br>
+          @if(is_null($loan_applications->whitebook) || empty($loan_applications->whitebook))
+         
+          @else
+          <a href="{{asset('attatchments_loans/'.$loan_applications->whitebook)}}">WhiteBook</a><br>
+          @endif
+       
           <a href="{{asset('attatchments_loans/'.$loan_applications->front_image)}}">Front Image</a><br>
           <a href="{{asset('attatchments_loans/'.$loan_applications->back_image)}}">Back Image</a><br>
           <a href="{{asset('attatchments_loans/'.$loan_applications->right_image)}}">Right Image</a><br>
           <a href="{{asset('attatchments_loans/'.$loan_applications->left_image)}}">Left Image</a><br>
+          
+          @if(is_null($loan_applications->chassis_number) || empty($loan_applications->chassis_number))
+         
+          @else
           <a href="{{asset('attatchments_loans/'.$loan_applications->chassis_number)}}">Chassis Number</a><br>
-          <a href="{{asset('attatchments_loans/'.$loan_applications->chassis_number)}}">Mileage </a><br>
-        </td>  
-       
+          @endif
+
+          @if(is_null($loan_applications->mileage) || empty($loan_applications->mileage))
+         
+          @else
+          <a href="{{asset('attatchments_loans/'.$loan_applications->mileage)}}">Mileage </a><br>
+          @endif
       
       <td>
       @if($employee_data->signature)
