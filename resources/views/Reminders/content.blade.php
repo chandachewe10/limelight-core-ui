@@ -1,5 +1,6 @@
 
 <h3>Create Reminders</h3>
+<p class="text-danger">We need a third party service provider to intergrate with which offers BULK SMS</p>
 
 <br>
 <div class="shadow-sm p-3 mb-5 bg-white rounded">
@@ -24,7 +25,7 @@
 </div>
 
 
-    <button type="submit" class="btn btn-primary">Send Message</button>
+    {{-- <button type="submit" class="btn btn-primary">Send Message</button> --}}
 </form>
 
 </div>

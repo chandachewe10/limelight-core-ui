@@ -730,7 +730,7 @@ button:focus{
              <label for="Upload Back Image of Vehicle (PNG/JPEG)">Upload Back Image of Collateral (PNG/JPEG)</label> <small class="text-danger">*</small>
  
              <input class="form-control"accept="image/jpeg, image/png" type="file" id="back_image" value="{{ old('back_image') }}" name="back_image" required/>
-             
+             <span class="text-danger">If your collateral is a mobile phone, laptop or any other hands free device, ensure the serial number is visible</span>         
              </div> 
  
  </div>

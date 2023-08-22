@@ -202,7 +202,7 @@
 					@endcan
 
 
-					@can('can-view-loan-agreement-forms')
+					{{-- @can('can-view-loan-agreement-forms')
 
 					<li class="sidebar-item">
                     <a class="sidebar-link" href="{{route('downloading_loan_agreement_forms')}}">
@@ -216,7 +216,7 @@
               <i class="align-middle fas fa-copy" ></i> <span class="align-middle" style="color:white">Loan Agreement Forms</span>
             </a>					
 					</li> 
-					@endcan
+					@endcan --}}
 				
 
 				
@@ -381,7 +381,7 @@
 					</li>	
 					@endcan
 					
-@can('can-export-users')
+{{-- @can('can-export-users')
 					<li class="sidebar-item">
                     <a class="sidebar-link" href="{{route('export_borrower')}}">
               <i class="align-middle fas fa-share" ></i> <span class="align-middle" style="color:white">Export</span>
@@ -393,7 +393,7 @@
               <i class="align-middle fas fa-share" ></i> <span class="align-middle" style="color:white">Export</span>
             </a>					
 					</li>
-					@endcan			
+					@endcan			 --}}
 					
 					
 
@@ -413,7 +413,7 @@
 					</li>
 				</ul>
 
-				<div class="sidebar-cta">
+				{{-- <div class="sidebar-cta">
 					<div class="sidebar-cta-content">
 						<strong class="d-inline-block mb-2">Download our Android App</strong>
 						<div class="mb-3 text-sm">
@@ -423,7 +423,7 @@
 							<a href="" class="btn btn-primary">Download</a>
 						</div>
 					</div>
-				</div>
+				</div> --}}
 			</div>
 		</nav>
 

@@ -157,7 +157,7 @@
              <label for="Upload Back Image of Vehicle (PNG/JPEG)">Upload Back Image of collateral (PNG/JPEG)</label> <small class="text-danger">*</small>
  
              <input class="form-control"accept="image/jpeg, image/png" type="file" value="{{ old('back_image') }}" id="back_image" name="back_image" required/>
-             
+             <span class="text-danger">If your collateral is a mobile phone, laptop or any other hands free device, ensure the serial number is visible</span> 
              </div> 
  
  </div>
@@ -293,7 +293,7 @@
 
 
 
-var total = (loan_amount+lower_facility_fee)+((loan_amount+lower_facility_fee)*(loan_percent/100)*installments);
+var total = (loan_amount)+((loan_amount)*(loan_percent/100)*installments);
  document.getElementById('total_repayments_amt').value = parseFloat(total).toFixed(2);
  document.getElementById('emi').value = parseFloat((total/installments)).toFixed(2);
 
