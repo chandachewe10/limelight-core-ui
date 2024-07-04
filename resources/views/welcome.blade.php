@@ -1,573 +1,496 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html class="no-js" lang="zxx">
+
 <head>
-	<title>{{config('app.name')}} | HOME</title>
-	<meta charset="UTF-8">
-	<meta name="description" content="Financial Cash Get affordable and accessible microfinance solutions. We offer low-interest loans for civil servants, private individuals, and auto loans. Our flexible loan products come with competitive rates and personalized customer service to help you achieve your financial goals. Apply online today!">
-	<meta name="keywords" content="Micronfin,Loans,Civil servants loans,Private loans,Autoloans,Low interest rates,Financial services,Microfinance,Quick loans,Personal loans,Business loans,Flexible repayment plans,Fast approval,Customer service.">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	
-	<!-- Favicon -->
-	{{-- <link href="{{asset('landing_page/img/apple-touch-icon.png')}}" rel="shortcut icon"/> --}}
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>SYLKAY | HOME</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-	<!-- Google font -->
-	<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i&display=swap" rel="stylesheet">
- 
-	<!-- Stylesheets -->
-	<link rel="stylesheet" href="{{asset('landing_page/css/bootstrap.min.css')}}"/>
-	<link rel="stylesheet" href="{{asset('landing_page/css/font-awesome.min.css')}}"/>
-	<link rel="stylesheet" href="{{asset('landing_page/css/owl.carousel.min.css')}}"/>
-	<link rel="stylesheet" href="{{asset('landing_page/css/flaticon.css')}}"/>
-	<link rel="stylesheet" href="{{asset('landing_page/css/slicknav.min.css')}}"/>
-	
+    <!-- <link rel="manifest" href="site.webmanifest"> -->
+    <link rel="shortcut icon" type="image/x-icon" href="{{asset('landing_page/img/favicon.png')}}">
+    <!-- Place favicon.ico in the root directory -->
 
-	<!-- Main Stylesheets -->
-	<link rel="stylesheet" href="{{asset('landing_page/css/style.css')}}"/>
+    <!-- CSS here -->
+    <link rel="stylesheet" href="{{asset('landing_page/css/bootstrap.min.css')}}">
+    <link rel="stylesheet" href="{{asset('landing_page/css/owl.carousel.min.css')}}">
+    <link rel="stylesheet" href="{{asset('landing_page/css/magnific-popup.css')}}">
+    <link rel="stylesheet" href="{{asset('landing_page/css/font-awesome.min.css')}}">
+    <link rel="stylesheet" href="{{asset('landing_page/css/themify-icons.css')}}">
+    <link rel="stylesheet" href="{{asset('landing_page/css/nice-select.css')}}">
+    <link rel="stylesheet" href="{{asset('landing_page/css/flaticon.css')}}">
+    <link rel="stylesheet" href="{{asset('landing_page/css/gijgo.css')}}">
+    <link rel="stylesheet" href="{{asset('landing_page/css/animate.min.css')}}">
+    <link rel="stylesheet" href="{{asset('landing_page/css/slick.css')}}">
+    <link rel="stylesheet" href="{{asset('landing_page/css/slicknav.css')}}">
 
-
-	<!--[if lt IE 9]>
-		<script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-		<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-	<![endif]-->
-
+    <link rel="stylesheet" href="{{asset('landing_page/css/style.css')}}">
+    <!-- <link rel="stylesheet" href="css/responsive.css"> -->
 </head>
+
 <body>
 @include('sweetalert::alert')
-	<!-- Page Preloder -->
-	<div id="preloder">
-		<div class="loader"></div>
-	</div>
+    <!--[if lte IE 9]>
+            <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
+        <![endif]-->
+
+    <!-- header-start -->
+    <header>
+        <div class="header-area ">
+            <div id="sticky-header" class="main-header-area">
+                <div class="container-fluid ">
+                    <div class="header_bottom_border">
+                        <div class="row align-items-center">
+                            <div class="col-xl-3 col-lg-2">
+                                <div class="logo">
+                                    <a href="{{'/'}}">
+                                        <img src="{{asset('landing_page/img/logo.jpg')}}" alt="" width="130" height="50">
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-xl-6 col-lg-7">
+                                <div class="main-menu  d-none d-lg-block">
+                                    <nav>
+                                        <ul id="navigation">
+                                            <li><a href="{{'/'}}">home</a></li>
+                                            <li><a href="#about">About</a></li>
+                                            <li><a href="{{'payroll'}}">Payroll Loans</a></li>
+                                            <li><a href="{{'auto'}}">Collateral Loans</a></li>
+
+                                            <li><a href="{{route('login')}}">Login</a></li>
+                                            <li><a href="#contact">Contact</a></li>
+                                        </ul>
+                                    </nav>
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 d-none d-lg-block">
+                                <div class="Appointment">
+                                    <div class="phone_num d-none d-xl-block">
+                                        <a href="#"> <i class="fa fa-phone"></i>+260 979419945</a>
+                                    </div>
+                                    <div class="d-none d-lg-block">
+                                        <a class="boxed-btn4" href="{{'payroll'}}">Apply for a Loan</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="mobile_menu d-block d-lg-none"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- header-end -->
+
+    <!-- slider_area_start -->
+    <div class="slider_area">
+        <div class="single_slider  d-flex align-items-center slider_bg_1">
+            <div class="container">
+                <div class="row align-items-center justify-content-center">
+                    <div class="col-lg-7 col-md-6">
+                        <div class="slider_text">
+                            <h3 class="wow fadeInRight" data-wow-duration="1s" data-wow-delay=".1s">Get your loan
+                                instantly with Sylkay</h3>
+                            <div class="sldier_btn wow fadeInLeft" data-wow-duration="1s" data-wow-delay=".2s">
+                                <a href="#" class="boxed-btn3">Get Started</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 col-md-6">
+                        <div class="payment_form white-bg wow fadeInDown" data-wow-duration="1.2s" data-wow-delay=".2s">
+                            <div class="info text-center">
+                                <h4>How much do you want?</h4>
+                                <p>We provide online instant cash loans with quick</p>
+                            </div>
+                            <div class="form">
+                                <div class="row">
+                                    <div class="col-12">
+                                        
+                                        <div class="single_input">
+                                            Amount: <span id="loanAmount">K1000</span>
+                                            <input id="loanAmountSlider" class="slider" type="range" step="500" min="200" max="50000" value="1000" oninput="updateAmount()"/>
+                                           
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="single_input">
+                                            <select class="wide" id="duration">
+                                                <option data-display="Month">Month</option>
+                                                <option value="1">3 Month</option>
+                                                <option value="2">6 Month</option>
+                                                <option value="3">9 Month</option>
+                                                <option value="4">12 Month</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <p>Total Repayment: <span id="totalPayment">K0</span><br/>
+                            Interest Fee @20% rate: <span id="interestPayment">K0</span>
+                        </p>
+                            <div class="submit_btn">
+                                <button class="boxed-btn3" type="submit" onclick="calculateRepayment()">Calculate </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- slider_area_end -->
+    <script>
+        function updateAmount() {
+            var amount = document.getElementById('loanAmountSlider').value;
+            document.getElementById('loanAmount').innerText = 'K' + amount;
+        }
+    
+        function calculateRepayment() {
+            var amount = document.getElementById('loanAmountSlider').value;
+            var duration = document.getElementById('duration').value;
+            var interestRate = 0.20; // 20% interest rate
+            var interestAmount = amount * interestRate;
+            var totalPayment = (parseFloat(amount) + parseFloat(interestAmount)).toFixed(2);
+            document.getElementById('totalPayment').innerText = 'K' + totalPayment;
+            document.getElementById('interestPayment').innerText = 'K' + interestAmount;
+        }
+    </script>
+    <!-- service_area_start  -->
+    <div class="service_area">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="section_title text-center mb-90">
+                        <span class="wow fadeInUp" data-wow-duration="1s" data-wow-delay=".1s"></span>
+                        <h3 class="wow fadeInUp" data-wow-duration="1s" data-wow-delay=".2s">What we offer for you</h3>
+                        <p class="wow fadeInUp" data-wow-duration="1s" data-wow-delay=".3s">We provide online instant
+                            cash loans with quick approval that suit your term</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="single_service wow fadeInLeft" data-wow-duration="1.2s" data-wow-delay=".5s">
+                        <div class="service_icon_wrap text-center">
+                            <div class="service_icon ">
+                                <img src="{{asset('landing_page/img/svg_icon/service_1.png')}}" alt="">
+                            </div>
+                        </div>
+                        <div class="info text-center">
+                            <span>Payroll Based Loan</span>
+                            <h3>k500 - k150000</h3>
+                        </div>
+                        <div class="service_content">
+                            <ul>
+                                <li> Borrow - k1000 over 3 months </li>
+                                <li> Interest rate - 20% monthly</li>
+                                <li>Total amount payable - K1200</li>
+                                <li>No hidden fees</li>
+                            </ul>
+                            <div class="apply_btn">
+                                <button class="boxed-btn3" type="submit"><a href="{{'payroll'}}">Apply Now</a></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="single_service wow fadeInUp" data-wow-duration="1s" data-wow-delay=".3s">
+                        <div class="service_icon_wrap text-center">
+                            <div class="service_icon ">
+                                <img src="{{asset('landing_page/img/svg_icon/service_2.png')}}" alt="">
+                            </div>
+                        </div>
+                        <div class="info text-center">
+                            <span>Collateral Based Loan</span>
+                            <h3>K3000 - K100000</h3>
+                        </div>
+                        <div class="service_content">
+                            <ul>
+                                <li> Borrow - K3000 over 3 months </li>
+                                <li> Interest rate - K600 per month</li>
+                                <li>Total amount payable - K3,300</li>
+                                <li>No hidden fees</li>
+                            </ul>
+                            <div class="apply_btn">
+                                <button class="boxed-btn3" type="submit"><a href="{{'auto'}}">Apply Now</a></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="single_service wow fadeInRight" data-wow-duration="1.2s" data-wow-delay=".5s">
+                        <div class="service_icon_wrap text-center">
+                            <div class="service_icon ">
+                                <img src="{{asset('landing_page/img/svg_icon/service_3.png')}}" alt="">
+                            </div>
+                        </div>
+                        <div class="info text-center">
+                            <span>Busines Loan</span>
+                            <h3>K100 - K20000</h3>
+                        </div>
+                        <div class="service_content">
+                            <ul>
+                                <li> Borrow - K400 over 3 months </li>
+                                <li> Interest rate - K80 per month</li>
+                                <li>Total amount payable - K480</li>
+                                <li>No hidden fees</li>
+                            </ul>
+                            <div class="apply_btn">
+                                <button class="boxed-btn3" type="submit">Boost your Business</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- service_area_end  -->
+
+    <!-- about_area_start  -->
+    <div class="about_area" id="about">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 col-md-6">
+                    <div class="about_img wow fadeInLeft" data-wow-duration="1s" data-wow-delay=".3s">
+                        <img src="{{asset('landing_page/img/about/about.png')}}" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <div class="about_info pl-68">
+                        <div class="section_title wow fadeInUp" data-wow-duration="1.2s" data-wow-delay=".3s">
+                            <h3>Why Choose Us?</h3>
+                        </div>
+                        <p class="wow fadeInUp" data-wow-duration="1.2s" data-wow-delay=".4s">We offer clear and frictionless consumer credit loans to help you with whatever you need — from getting extra cash for your studies to buying your dream car. Sylkay Credit is designed to make the process as easy as possible, with a payment plan to set out monthly installments that suit you.</p>
+                        <div class="about_list">
+                            <ul>
+                                <li class="wow fadeInRight" data-wow-duration="1s" data-wow-delay=".5s">Loans with quick
+                                    approval.</li>
+                                <li class="wow fadeInRight" data-wow-duration="1s" data-wow-delay=".6s">Customize a loan
+                                    based on the amount.</li>
+                                <li class="wow fadeInRight" data-wow-duration="1s" data-wow-delay=".7s">Good credit
+                                    profile and you have built your loan.</li class="wow fadeInRight"
+                                    data-wow-duration="1s" data-wow-delay=".8s">
+                                <li class="wow fadeInRight" data-wow-duration="1s" data-wow-delay=".9s">We provide
+                                    online instant cash loans.</li>
+                            </ul>
+                        </div>
+                        <!-- <div class="about_btn wow fadeInRight" data-wow-duration="1.3s" data-wow-delay=".5s">
+                            <a class="boxed-btn3" href="apply.html">About Us</a>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- about_area_end  -->
+
+    <div class="works_area">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="section_title text-center mb-90">
+                        <span class="wow lightSpeedIn" data-wow-duration="1s" data-wow-delay=".1s"></span>
+                        <h3 class="wow fadeInUp" data-wow-duration="1s" data-wow-delay=".2s">How it Works</h3>
+                        <p class="wow fadeInUp" data-wow-duration="1s" data-wow-delay=".3s">We provide online instant
+                            cash loans with quick approval that suit your term</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-lg-4">
+                    <div class="single_works wow fadeInUp" data-wow-duration="1s" data-wow-delay=".4s">
+                        <span>
+                            01
+                        </span>
+                        <h3>Apply for loan</h3>
+                        <p>We will customize a loan based on the
+                            amount of cash your company need term</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="single_works wow fadeInUp" data-wow-duration="1s" data-wow-delay=".5s">
+                        <span>
+                            02
+                        </span>
+                        <h3>Application review</h3>
+                        <p>After careful review, confirm your payment plan with an electronic signature</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="single_works wow fadeInUp" data-wow-duration="1s" data-wow-delay=".6s">
+                        <span>
+                            03
+                        </span>
+                        <h3>Get funding fast</h3>
+                        <p>You will automatically receive the money into your account.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+   
+   
+    <div class="apply_loan overlay">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 col-md-7">
+                    <div class="loan_text wow fadeInLeft" data-wow-duration="1s" data-wow-delay=".3s">
+                        <h3>Apply for a payroll based Loan, business loan or secured/collateral based loan
+                            </h3>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-5">
+                    <div class="loan_btn wow fadeInUp" data-wow-duration="1.2s" data-wow-delay=".4s">
+                        <a class="boxed-btn3" href="{{'payroll'}}">Apply Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer start -->
+    <footer class="footer" id="footer">
+        <div class="footer_top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-4 col-md-6 col-lg-3">
+                        <div class="footer_widget wow fadeInUp" data-wow-duration="1s" data-wow-delay=".3s">
+                            <div class="footer_logo">
+                                <a href="#">
+                                   <img src="{{asset('landing_page/img/logo.jpg')}}" alt="" width="130" height="50">
+                                </a>
+                            </div>
+                            <p>
+                                info@sylkay.com <br>
+                                +260 979419945 <br>
+                                Lusaka
+                            </p>
+                            <div class="socail_links">
+                                <ul>
+                                    <li>
+                                        <a href="#">
+                                            <i class="ti-facebook"></i>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#">
+                                            <i class="fa fa-google-plus"></i>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#">
+                                            <i class="fa fa-twitter"></i>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#">
+                                            <i class="fa fa-instagram"></i>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-md-6 col-lg-3">
+                        <div class="footer_widget wow fadeInUp" data-wow-duration="1.1s" data-wow-delay=".4s">
+                            <h3 class="footer_title">
+                                Services
+                            </h3>
+                            <ul>
+                                <li><a href="#">Payroll Based Loans</a></li>
+                                <li><a href="#">Business Loans</a></li>
+                                <li><a href="#">Collateral Based Loans</a></li>
+                                
+                            </ul>
+
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-md-6 col-lg-2">
+                        <div class="footer_widget wow fadeInUp" data-wow-duration="1.2s" data-wow-delay=".5s">
+                            <h3 class="footer_title">
+                                Useful Links
+                            </h3>
+                            <ul>
+                                <li><a href="#about">About</a></li>
+                                <li><a href="{{route('login')}}">Login</a></li>
+                                <li><a href="#contact">Contact</a></li>
+                                <li><a href="#">Support</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-4 col-md-6 col-lg-4">
+                        <div class="footer_widget wow fadeInUp" data-wow-duration="1.3s" data-wow-delay=".6s">
+                            <h3 class="footer_title">
+                                Subscribe
+                            </h3>
+                            <form action="#" class="newsletter_form">
+                                <input type="text" placeholder="Enter your mail">
+                                <button type="submit">Subscribe</button>
+                            </form>
+                            <p class="newsletter_text">Subscribe to recieve our latest promotions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copy-right_text wow fadeInUp" data-wow-duration="1.4s" data-wow-delay=".3s">
+            <div class="container">
+                <div class="footer_border"></div>
+                <div class="row">
+                    <div class="col-xl-12">
+                        <p class="copy_right text-center">
+                           
+                            Copyright &copy;
+                            <script>document.write(new Date().getFullYear());</script> All rights reserved | This
+                           website is powered by <a
+                                href="https://" target="_blank">Chanda Chewe</a>
+                           
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!--/ footer end  -->
+
+    <!-- link that opens popup -->
+    <!-- JS here -->
+    <script src="{{asset('landing_page/js/vendor/modernizr-3.5.0.min.js')}}"></script>
+    <script src="{{asset('landing_page/js/vendor/jquery-1.12.4.min.js')}}"></script>
+    <script src="{{asset('landing_page/js/popper.min.js')}}"></script>
+    <script src="{{asset('landing_page/js/bootstrap.min.js')}}"></script>
+    <script src="{{asset('landing_page/js/owl.carousel.min.js')}}"></script>
+    <script src="{{asset('landing_page/js/isotope.pkgd.min.js')}}"></script>
+    <script src="{{asset('landing_page/js/ajax-form.js')}}"></script>
+    <script src="{{asset('landing_page/js/waypoints.min.js')}}"></script>
+    <script src="{{asset('landing_page/js/jquery.counterup.min.js')}}"></script>
+    <script src="{{asset('landing_page/js/imagesloaded.pkgd.min.js')}}"></script>
+    <script src="{{asset('landing_page/js/scrollIt.js')}}"></script>
+    <script src="{{asset('landing_page/js/jquery.scrollUp.min.js')}}"></script>
+    <script src="{{asset('landing_page/js/wow.min.js')}}"></script>
+    <script src="{{asset('landing_page/js/nice-select.min.js')}}"></script>
+    <script src="{{asset('landing_page/js/jquery.slicknav.min.js')}}"></script>
+    <script src="{{asset('landing_page/js/jquery.magnific-popup.min.js')}}"></script>
+    <script src="{{asset('landing_page/js/plugins.js')}}"></script>
+    <script src="{{asset('landing_page/js/gijgo.min.js')}}"></script>
+    <script src="{{asset('landing_page/js/slick.min.js')}}"></script>
+
+
+
+    <!--contact js-->
+    <script src="{{asset('landing_page/js/contact.js')}}"></script>
+    <script src="{{asset('landing_page/js/jquery.ajaxchimp.min.js')}}"></script>
+    <script src="{{asset('landing_page/js/jquery.form.js')}}"></script>
+    <script src="{{asset('landing_page/js/jquery.validate.min.js')}}"></script>
+    <script src="{{asset('landing_page/js/mail-script.js')}}"></script>
+
+
+    <script src="{{asset('landing_page/js/main.js')}}"></script>
+</body>
 
-	<!-- Header Section -->
-	<header class="header-section">
-		<a href="{{'/'}}" class="site-logo">
-		<h3><span style="color: white;">Debit</span><span style="color:rgb(230, 216, 25)">FINANCIALS</span></h3>
-		</a>
-		<nav class="header-nav">
-			<ul class="main-menu">
-				<li><a href="{{'/'}}" class="active">Home</a></li>
-				<li><a href="{{route('about_us')}}">About Us</a></li>
-				
-				<li><a href="{{route('login')}}">Login</a></li>
-				<li><a href="{{route('contact')}}">Contact</a></li>
-			</ul>
-			<div class="header-right">
-				<a href="#" class="hr-btn"><i class="flaticon-029-telephone-1"></i>Call us now! </a>
-				<div class="hr-btn hr-btn-2">+260974447077</div>
-			</div>
-		</nav>
-	</header>
-	<!-- Header Section end -->
-
-	<!-- Hero Section end -->
-	<section class="hero-section">
-		<div class="container">
-			<div class="row">
-				<div class="col-lg-5">
-					<div class="hs-text">
-						<h2>Affordabe Loans</h2>
-						<p>Payroll based Loans and Collateral Based Loans.</p>
-						<a href="#" class="site-btn sb-dark">Get Started</a>
-					</div>
-				</div>
-
-
-
-
-
-<!--Loan Calculator For starter pack starts Here-->
-<div id="civil-servant" class="col-lg-7">
-					
-					<form class="hero-form">
-						
-				<!--Loan tabs starts here -->  
-				
-<ul class="nav nav-pills">
-  <li class="nav-item">
-    <a class="nav-link active" aria-current="page" onclick="civil_servants();" href="javascript:void(0)"><strong>CIVIL SERVANTS</strong></a>
-  </li>
-
-  
-  <li class="nav-item">
-    <a class="nav-link" onclick="collateral_loans();" href="javascript:void(0)"><strong>COLLATERAL BASED</strong></a>
-  </li>
-  
-</ul>
-
-<hr>
-
-				<!--Loan tabs ends here-->
-
-
-
-<h5 style="color: white;font-weight: bold;">CIVIL SERVANTS</h5>	
-					
-<hr style="background-color: rgb(124, 117, 117);">
-<!--Amount output-->
-<div style="color: white;">How much would you like?</div>
-<br>
-        <div style="font-weight:bold; color:white">K @{{amountoutput}}</div>
-        <!--Amount Input-->
-        <div class="slidecontainer">
-          <input v-model="amountoutput" step="100" type="range" min="200" max="1000" value="500" class="slider" >
-          </div>
-          
-        <!--Period Input-->
-		<div style="color: white;">For how long ?</div>
-		<hr>
-        <div style="font-weight:bold; color: white;">@{{periodoutput}} Week(s)</div>
-        <!--Period Output-->
-         <div class="slidecontainer">
-          <input v-model="periodoutput" type="range" min="1" max="4" value="2" class="slider">
-          </div>
-        
-<hr>
-						<!--Loan Calculator Ends-->
-
-<!--Results amortisation-->	
-		
-		<!--Amount to Pay-->
-		<div style="color: white;">Interest Amount : K @{{InterestAmount}}</div>
-		
-		 <!-- Service Fee -->
-	  
-		 {{-- <div style="color: aliceblue;">Service Fee : K 100 </div> --}}
-		<!--Amount to pay -->
-	  
-	   <div style="color: aliceblue;">Total Amount To Pay : K @{{amountToPay}}</div>
-
-	   <!-- EMI -->
-	  
-	   <div style="color: aliceblue;">Equated weekly installment (EWI) : K @{{weekly}}</div>
-			<hr>		   
-		
-<hr>
-		<!--End results amortisation-->
-
-        
-  
-  <span style="color:white"> By clicking on 'Apply for a loan now!' and/or proceeding with this Loan, you have read and accept our <a href="" data-toggle="modal" data-target="#"> terms and conditions</a></span>
-  <br><br>
-		
-
-        
-						<button class="site-btn"><a href="{{'payroll'}}" style="color:white">Apply for a loan now!</a></button>
-					</form>
-				</div>
-			
-		
-<!--End results amortisation - starter pack-->
-
-
-
-
-
-
-
-
-
-<!--Loan Calculator For Collateral based starts Here-->
-<div id="collateral-loan" style="display: none;" class="col-lg-7">
-					
-					<form class="hero-form">
-						
-				<!--Loan tabs starts here -->  
-				
-				<ul class="nav nav-pills">
-  <li class="nav-item">
-    <a class="nav-link" onclick="civil_servants();" href="javascript:void(0)"><strong>CIVIL SERVANTS</strong></a>
-  </li>
-  
-  <li class="nav-item">
-    <a class="nav-link active" aria-current="page" onclick="collateral_loans();" href="javascript:void(0)"><strong>COLLATERAL BASED</strong></a>
-  </li>
- 
-</ul>
-
-<hr>
-
-				<!--Loan tabs ends here-->
-
-
-
-<h5 style="color: white;font-weight: bold;">Collateral Based</h5>	
-					
-<hr style="background-color: rgb(124, 117, 117);">
-<!--Amount output-->
-<div style="color: white;">How much would you like?</div>
-<br>
-        <div style="font-weight:bold; color:white">K @{{amountoutput}}</div>
-        <!--Amount Input-->
-        <div class="slidecontainer">
-          <input v-model="amountoutput" step="1000" type="range" min="200" max="7000" value="3500" class="slider" >
-          </div>
-          
-        <!--Period Input-->
-		<div style="color: white;">For how long ?</div>
-		<hr>
-        <div style="font-weight:bold; color: white;">@{{periodoutput}} Week(s)</div>
-        <!--Period Output-->
-         <div class="slidecontainer">
-          <input v-model="periodoutput" type="range" min="1" max="4" value="3" class="slider">
-          </div>
-        
-<hr>
-						<!--Loan Calculator Ends-->
-
-<!--Results amortisation-->	
-		
-		<!--Amount to Pay-->
-		<div style="color: white;font-family:cursive;">Interest Amount : K @{{InterestAmount}}</div>
-		
-		
-		<!--Amount to pay -->
-	  
-	   <div style="color: aliceblue; font-family:cursive;">Total Amount To Pay : K @{{amountToPay}}</div>
-
-	   <!-- EMI -->
-	  
-	   <div style="color: aliceblue; font-family:cursive;">Equated weekly installment (EWI) : K @{{weekly}}</div>
-			<hr>		   
-		
-<hr>
-		<!--End results amortisation-->
-		<span style="color:white"> By clicking on 'Apply for a loan now!' and/or proceeding with this Loan, you have read and accept our <a href="" data-toggle="modal" data-target="#"> terms and conditions</a></span>
-  <br><br>		
-						<button class="site-btn"><a href="{{'auto'}}" style="color:white">Apply for a loan now!</a></button>
-					</form>
-				</div>
-			
-		
-<!--End results amortisation - auto loan-->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<script> 
-function civil_servants(){
-	document.getElementById('civil-servant').style.display="block";
-	document.getElementById('collateral-loan').style.display="none";
-	
-}
-
-function collateral_loans(){
-	document.getElementById('civil-servant').style.display="none";
-	document.getElementById('collateral-loan').style.display="block";
-	
-}
-
-
-
-</script>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-			</div>
-		</div>
-		<div class="hero-slider owl-carousel">
-			<div class="hs-item set-bg" data-setbg="{{asset('landing_page/img/hero-slider/1.jpg')}}"></div>
-			<div class="hs-item set-bg" data-setbg="{{asset('landing_page/img/hero-slider/2.jpg')}}"></div>
-			<div class="hs-item set-bg" data-setbg="{{asset('landing_page/img/hero-slider/3.jpg')}}"></div>
-		</div>
-	</section>
-	<!-- Hero Section end -->
-
-	<!-- Why Section end -->
-	<section class="why-section spad">
-		<div class="container">
-			<div class="text-center mb-5 pb-4">
-				<h2>Why Choose us?</h2>
-			</div>
-			<div class="row">
-				<div class="col-md-4">
-					<div class="icon-box-item">
-						<div class="ib-icon">
-							<i class="flaticon-012-24-hours"></i>
-						</div>
-						<div class="ib-text">
-							<h5>Money in 1 Hour!</h5>
-							<p>All it takes is a few minutes. We’re fast, easy and headache-free. </p>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4">
-					<div class="icon-box-item">
-						<div class="ib-icon">
-							<i class="fa fa-money"></i>
-						</div>
-						<div class="ib-text">
-							<h5>Deposit to Your Account</h5>
-							<p>Once your Loan is approved, funds are deposited electronically into your account!</p>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4">
-					<div class="icon-box-item">
-						<div class="ib-icon">
-							<i class="fa fa-laptop"></i>
-						</div>
-						<div class="ib-text">
-							<h5>Apply Now</h5>
-							<p>Complete our easy online application. It takes 5 minutes and there is no paperwork. Fully automated!</p>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class="text-center pt-3">
-				<a href="#" class="site-btn sb-big" >Get Started!</a>
-			</div>
-		</div>
-	</section>
-	<!-- Why Section end -->
-
-
-	<!-- CTA Section end -->
-	<section class="cta-section set-bg" data-setbg="img/cta-bg.jpg">
-		<div class="container">
-			<h2>Already have a <strong style="color:rgb(230, 216, 25)">Account?</strong> </h2>
-			<h5>If you're returning client you just need to login and Apply.</h5>
-			<a href="{{route('login')}}" class="site-btn sb-dark sb-big">Login</a>
-		</div>
-	</section>
-	<!-- CTA Section end -->
-
-
-	<!-- Feature Section -->
-	<section class="feature-section spad">
-		<div class="container">
-			<div class="feature-item">
-				<div class="row">
-					<div class="col-lg-6">
-						<img src="{{asset('landing_page/img/feature-1.jpg')}}" alt="">
-					</div>
-					<div class="col-lg-6">
-						<div class="feature-text">
-							<h2>Getting Your Loan</h2>
-							<p>The process of applying for an instant cash loan is completely digital. All you have to do is click on 'Get Started' for the first time client and create a profile or click on 'Login' for returning client to login to your profile.
-						<br>Upload all the necessary documents and select the loan amount and tenure. The company will review your documents and if they are found to be perfect, the loan amount will be disbursed to your bank account as soon as possible.</p>
-							<a href="#" class="readmore">Get Started<img src="{{asset('landing_page/img/arrow.png')}}" alt=""></a>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class="feature-item">
-				<div class="row">
-					<div class="col-lg-6 order-lg-2">
-						<img src="{{asset('landing_page/img/feature-2.jpg')}}" alt="">
-					</div>
-					<div class="col-lg-6 order-lg-1">
-						<div class="feature-text">
-							<h2>Get approved in minutes after you apply online</h2>
-							<p>You will get a quick loan approval decision through your portal and your email address which you used for creating your account on our system, so there is no wait for an answer.</p>
-							<a href="#" class="readmore">Login<img src="{{asset('landing_page/img/arrow.png')}}" alt=""></a>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- Feature Section end -->
-
-
-	<!-- 
-	<section class="help-section spad">
-		<div class="container">
-			<div class="text-center text-white mb-5 pb-4">
-				<h2>How a personal loan can help</h2>
-			</div>
-			<div class="row">
-				<div class="col-md-6">
-					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tem por incididunt ut labore et dolore mag na aliqua.  Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse potenti. Ut gravida mattis magna, non varius lorem sodales nec.</p>
-				</div>
-				<div class="col-md-6">
-					<p>Sit amet, consectetur adipiscing elit, sed do eiusmod tem por incididunt ut labore et dolore mag na aliqua.  Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse potenti. Ut gravida mattis magna, non varius lorem sodales nec. In libero orci, ornare non nisl.</p>
-				</div>
-			</div>
-			<div class="row">
-				<div class="col-md-4">
-					<ul class="help-list">
-						<li>Buying a car</li>
-						<li>Take control of your finances</li>
-						<li>Pay school tuitions</li>
-						<li>Adding value to your home</li>
-					</ul>
-				</div>
-				<div class="col-md-4">
-					<ul class="help-list">
-						<li>Increese your budget</li>
-						<li>Have a day to remember</li>
-						<li>Get a new card</li>
-						<li>Go on a holliday</li>
-					</ul>
-				</div>
-				<div class="col-md-4">
-					<ul class="help-list">
-						<li>Get an Insurance</li>
-						<li>Take a trip</li>
-						<li>Help your kids</li>
-						<li>Renovate your home</li>
-					</ul>
-				</div>
-			</div>
-		</div>
-	</section>
-	 -->
-
-
-	<!-- Info Section -->
-	<section class="info-section spad">
-		<div class="container">
-			<div class="row">
-				<div class="col-lg-5">
-					<img src="{{asset('landing_page/img/info-img.jpg')}}" alt="">
-				</div>
-				<div class="col-lg-7">
-					<div class="info-text">
-						<h2>We’re here to help</h2>
-						<h5>Monday to Friday (8am to 5pm)<!-- and Friday (8am to 5pm)-->.</h5>
-						<!--
-													<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tem por incididunt ut labore et dolore mag na aliqua.  Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse potenti. Ut gravida mattis magna, non varius lorem sodales nec. In libero orci, ornare non nisl.</p>
--->
-													<ul>
-							<li style="color:rgb(230, 216, 25)">+260974447077</li>
-							<li style="color:rgb(230, 216, 25)"></li>
-						</ul>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- Info Section end -->
-
-	<!-- 
-	<section class="score-section text-white set-bg" data-setbg="img/score-bg.jpg">
-		<div class="container">
-			<div class="row">
-				<div class="col-xl-6 col-lg-8">
-					<h2>Calculate my Score</h2>
-					<h4>Check your credit reports as often as you want, it won't affect your scores.</h4>
-					<a href="#" class="site-btn sb-big">show my score</a>
-				</div>
-			</div>
-			<img src="img/hand.png" alt="" class="hand-img">
-		</div>
-	</section>
-	-->
-
-	<!-- Footer Section -->
-	<footer class="footer-section">
-		<div class="container">
-			<a href="" class="footer-logo">
-			<h3><span style="color: white;">Debit</span><span style="color:rgb(230, 216, 25)">FINANCIALS</span></h3>
-			</a>
-			<div class="row">
-				<div class="col-lg-4 col-sm-6">
-					<div class="footer-widget">
-						<h2>What we do</h2>
-						<ul>
-							<li><a href="{{'payroll'}}">Civil Servants </a></li>
-							<li><a href="{{'auto'}}">Collateral Based</a></li>
-							
-						</ul>
-					</div>
-				</div>
-				<div class="col-lg-4 col-sm-6">
-					<div class="footer-widget">
-						<h2>Useful Links</h2>
-						<ul>
-							<li><a href="{{route('about_us')}}">About us</a></li>
-							<li><a href="{{'/'}}">Get Started</a></li>
-							<li><a href="{{route('login')}}">Login</a></li>
-							<li><a target="_blank" href="">Our Company</a></li>
-							{{-- <li><a target="_blank" href="">Insurance</a></li>
-							<li><a  target="_blank" href="https://elianaconnect.com">Softwares</a></li> --}}
-							
-						</ul>
-					</div>
-				</div>
-				<!--
-				<div class="col-lg-3 col-sm-6">
-					<div class="footer-widget">
-						<h2>Legal</h2>
-						<ul>
-							<li><a href="#">Privacy policy</a></li>
-							<li><a href="#">2go principles</a></li>
-							<li><a href="#">Website terms</a></li>
-							<li><a href="#">Cookie policy</a></li>
-							<li><a href="#">Conflicts policy</a></li>
-						</ul>
-					</div>
-				</div>
--->
-				<div class="col-lg-4 col-sm-6">
-					<div class="footer-widget">
-						<h2>Site Info</h2>
-						<ul>
-							<li><a href="mailto:">Support</a></li>
-							<li><a href="">FAQ</a></li>
-							<li><a href="">Sitemap</a></li>
-							<li><a href="">Privacy policy</a></li>
-							<li><a href="{{route('contact')}}">Contact us</a></li>
-						</ul>
-					</div>
-				</div>
-			</div>
-			
-			<div class="copyright"><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved <strong>Debit-FINANCIALS</strong>| This website is made powered by <a style="color:royalblue" href="" target="_blank">MACROIT</a>
-<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></div>
-		</div>
-	</footer>
-	<!-- Footer Section end -->
-
-
-<!---Terms and conditions for Payroll civil servants--> 
-@include('LoanTerms.web_payroll')
-<!---Terms and conditions for Private Sector--> 
-@include('LoanTerms.web_private')
-<!---Terms and conditions for Collateral Based--> 
-@include('LoanTerms.web_auto')
-
-
-
-	
-	<!--====== Javascripts & Jquery ======-->
-	<script src="{{asset('landing_page/js/jquery-3.2.1.min.js')}}"></script>
-	<script src="{{asset('landing_page/js/bootstrap.min.js')}}"></script>
-	<script src="{{asset('landing_page/js/jquery.slicknav.min.js')}}"></script>
-	<script src="{{asset('landing_page/js/owl.carousel.min.js')}}"></script>
-	<script src="{{asset('landing_page/js/jquery-ui.min.js')}}"></script>
-	<script src="{{asset('landing_page/js/main.js')}}"></script>
-	<script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script>
-	<script src="{{asset('landing_page/js/calculator.js')}}"></script>
-
-	</body>
 </html>

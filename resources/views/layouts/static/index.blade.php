@@ -108,12 +108,12 @@
 
 				<div class="sidebar-cta">
 					<div class="sidebar-cta-content">
-						<strong class="d-inline-block mb-2">Eliana CashXpress</strong>
+						<strong class="d-inline-block mb-2">{{config('app.name')}}</strong>
 						<div class="mb-3 text-sm">
-						Our chatbot is designed to help you easily apply for a loan online. Whether you're a civil servant, private sector employee, or looking for an auto loan, our chatbot is here to guide you through the process!
+						If you’re looking to apply for a new loan, click on the “Apply Now” button to get started. If you’ve already applied, you can track the status of your application and manage your account right from this dashboard.
 						</div>
 						<div class="d-grid">
-							<a href="" class="btn btn-primary">ChatBot</a>
+							<a href="" class="btn btn-primary">Sylkay</a>
 						</div>
 					</div>
 				</div>
@@ -198,7 +198,7 @@
 												<h4 class="mt-1 mb-3" style="font-weight: bold;"><a style="color:black" href="{{route('loanapplication',encrypt(Auth::user()->employee_id))}}">Apply Now</a></h4>
 												
 												<div class="mb-0">
-													<span class="text-danger"> <i class="mdi mdi-arrow-bottom-right"></i>as low 6.69% Interest rate </span>
+													<span class="text-danger"> <i class="mdi mdi-arrow-bottom-right"></i>as low 20% Interest rate </span>
 													<span class="text-muted">per month</span>
 												</div>
 											</div>
@@ -310,11 +310,18 @@ let profilepic = document.getElementById("profilepicture").value;
 							<div class="card flex-fill w-100">
 								<div class="card-header">
 
-									<h5 class="card-title mb-0">Investing Platform</h5>
+									<h5 class="card-title mb-0">Welcome to Sylkay</h5>
 								</div>
 								<div class="card-body py-3">
 									<div class="chart chart-sm">
-									<p>We are thrilled to announce the upcoming launch of our groundbreaking investing platform. Our team has been hard at work developing a powerful solution that will revolutionize the way you manage and grow your wealth.<br><br> With a steadfast commitment to empowering our clients and delivering exceptional financial services, we are excited to bring you an unparalleled investing experience.<br><br>Get ready to take control of your financial future. We look forward to embarking on this exciting journey with you!😊😊😊😊</p>	
+									<p>
+									Hello <strong>{{auth()->user()->firstname}}</strong>,<br><br>
+
+Welcome to your Sylkay!<br><br>			
+We’re thrilled to have you on board. Whether you're here to explore our loan options or manage your existing loans, we're here to support you every step of the way.
+<br>
+If you’re looking to apply for a new loan, click on the “Apply Now” button to get started. If you’ve already applied, you can track the status of your application and manage your account right from this dashboard.
+									 </p>	
 									</div>
 								</div>
 							</div>
@@ -332,7 +339,7 @@ let profilepic = document.getElementById("profilepicture").value;
 					<div class="row text-muted">
 						<div class="col-6 text-start">
 							<p class="mb-0">
-								<a class="text-muted" href="https://www.elianaconnect.com" target="_blank"><strong>Powered by Eliana-connect</strong></a>
+								<a class="text-muted" href="" target="_blank"><strong>Powered by Macroit</strong></a>
 							</p>
 						</div>
 						<div class="col-6 text-end">

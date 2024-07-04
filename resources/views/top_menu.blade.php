@@ -121,12 +121,12 @@
 
 				<div class="sidebar-cta">
 					<div class="sidebar-cta-content">
-						<strong class="d-inline-block mb-2">Cash Financials</strong>
+						<strong class="d-inline-block mb-2">Sylkay</strong>
 						<div class="mb-3 text-sm">
-						Our chatbot is designed to help you easily apply for a loan online. Whether you're a civil servant, private sector employee, or looking for an auto loan, our chatbot is here to guide you through the process!
+						If you’re looking to apply for a new loan, click on the “Apply Now” button to get started. If you’ve already applied, you can track the status of your application and manage your account right from this dashboard.
 						</div>
 						<div class="d-grid">
-							<a href="" class="btn btn-primary">Chat-Bot</a>
+							<a href="" class="btn btn-primary">Sylkay</a>
 						</div>
 					</div>
 				</div>

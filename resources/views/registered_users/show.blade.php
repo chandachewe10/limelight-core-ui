@@ -175,7 +175,7 @@ $attachments = $employee->reg_employee_attachment()->get();
                
                 {{$employee->bank_account_no}}
                
-                <p class="mt-4 mb-1" style="font-size: .77rem;">MBank Account Name</p>
+                <p class="mt-4 mb-1" style="font-size: .77rem;">Bank Account Name</p>
                
                 {{$employee->bank_account_name}}
                 
