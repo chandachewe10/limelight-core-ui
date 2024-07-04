@@ -686,10 +686,10 @@ public function approve(Request $request){
     ## If Loan Application has been approved successfully
 
     
-// // Compile the loan agreement form  
-// $hold_loan = web_loan_application::where('loan_number',"=",$request->loan_number)->first(); 
-// $applicant = reg_employee_mst::find($hold_loan->employee_id);
-// $rep = auth()->user()->firstname. ' '.auth()->user()->lastname;
+// Compile the loan agreement form  
+$hold_loan = web_loan_application::where('loan_number',"=",$request->loan_number)->first(); 
+$applicant = reg_employee_mst::find($hold_loan->employee_id);
+$rep = auth()->user()->firstname. ' '.auth()->user()->lastname;
 
 
 // // Compile Loan Agreement if Signature Exists For Both Client and Company Represantative
