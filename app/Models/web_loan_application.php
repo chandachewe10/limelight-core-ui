@@ -25,6 +25,7 @@ class web_loan_application extends Model
         'mobile_money_name',
         'approved',
         'loan_number',
+        'loan_agreement_file'
     ];
 }
 

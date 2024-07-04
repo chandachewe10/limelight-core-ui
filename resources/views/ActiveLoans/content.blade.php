@@ -3,6 +3,7 @@
     <tr>
       <th scope="col">No</th>
       <th scope="col">Loan Number</th>
+      <th scope="col">Loan Agreement</th>
       <th scope="col">Loan Type</th>
       <th scope="col">Employee ID</th>
       <th scope="col">Company</th>
@@ -48,6 +49,7 @@
         columns: [
             {data: 'DT_RowIndex', name: 'DT_RowIndex'},
             {data: 'loan_number', name: 'loan_number'},
+            {data: 'loan_agreement_file', name: 'loan_agreement_file'},
             {data: 'loan_type', name: 'loan_type'},
             {data: 'mannumber', name: 'mannumber'},
             {data: 'company_id', name: 'company_id'},

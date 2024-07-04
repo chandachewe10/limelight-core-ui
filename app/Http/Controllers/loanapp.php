@@ -699,14 +699,18 @@ $rep = auth()->user()->firstname. ' '.auth()->user()->lastname;
 //   // Loan Agreement For Private or Civil Servants
  
 // if($loan_applications->loan_type == 1 || $loan_applications->loan_type == 3){
-// $pdf = Pdf::loadView('LoanTerms.company_payroll', compact('hold_loan','applicant','rep'))
-// ->setOptions(['defaultFont' => 'sans-serif','isRemoteEnabled' => true]);
-// $attachment = $pdf->output();
+$pdf = Pdf::loadView('LoanTerms.company_payroll', compact('hold_loan','applicant','rep'))
+->setOptions(['defaultFont' => 'sans-serif','isRemoteEnabled' => true]);
+$attachment = $pdf->output();
 
-// $fileName = $request->loan_number.'.pdf';
+$fileName = $request->loan_number.'.pdf';
 
-// Storage::disk("loan_agreement_forms")->put('FORMS/'.$fileName, $attachment);
+Storage::disk("loan_agreement_forms")->put('FORMS/'.$fileName, $attachment);
 // }
+
+// Attach the loan agreement file to this Loan  
+$hold_loan->loan_agreement_file = 'FORMS/'.$fileName;
+$hold_loan->save();
 
 
 // // Loan Agreement For Auto Loans

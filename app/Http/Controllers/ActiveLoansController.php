@@ -25,6 +25,16 @@ public function active_loans(Request $request){
              ->addColumn('loan_number', function($data){
                 return $data->loan_number;
             })  
+            ->addColumn('loan_agreement_file', function($data){
+                $fileUrl = asset($data->loan_agreement_file); 
+                if($fileUrl){
+                    return '';
+                }
+                else{
+                return '<a href="' . $fileUrl . '" target="_blank">Download</a>'; 
+                }
+            })
+            
              ->addColumn('loan_type', function($data){
                 if($data->loan_type == 1){
                     return "CIVIL SERVANTS LOAN";
@@ -75,7 +85,7 @@ public function active_loans(Request $request){
                  return date('d,F-Y',strtotime($data->created_at));
              })  
              
-             ->rawColumns(['loan_number','loan_type','mannumber','company_id','duration','loan_amount','payment_mode','mobile_money_number','mobile_money_name','due_date','created_at'])
+             ->rawColumns(['loan_number','loan_agreement_file','loan_type','mannumber','company_id','duration','loan_amount','payment_mode','mobile_money_number','mobile_money_name','due_date','created_at'])
              ->make(true);
      //}
  
