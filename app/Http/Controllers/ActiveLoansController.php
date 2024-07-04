@@ -26,8 +26,8 @@ public function active_loans(Request $request){
                 return $data->loan_number;
             })  
             ->addColumn('loan_agreement_file', function($data){
-                $fileUrl = asset($data->loan_agreement_file); 
-                if($fileUrl){
+                $fileUrl = asset('terms_conditions/'.$data->loan_agreement_file); 
+                if(!$fileUrl){
                     return '';
                 }
                 else{

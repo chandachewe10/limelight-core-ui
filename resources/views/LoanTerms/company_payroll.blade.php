@@ -43,7 +43,7 @@
 </head>
 <body>
     <div class="header">
-    <img src="{{asset('landing_page/img/logo.jpg')}}" alt="" width="130" height="50">
+    <!-- <img src="{{asset('landing_page/img/logo.jpg')}}" alt="" width="130" height="50"> -->
     <br><br>
         <h1>SYLKAY CASH EXPRESS</h1>
         <p>Plot No.9010, Nationalist Road UTH.P/Bag 33816 Lusaka, Zambia. Tel: 0964 049689</p>

@@ -4,7 +4,7 @@
       <th scope="col">No</th>
       <th scope="col">Email</th>
       <th scope="col">Subscribed On</th>
-      <th scope="col">Message</th>    
+      <!-- <th scope="col">Action</th>     -->
     </tr>
   </thead>
   <tbody>
@@ -27,7 +27,7 @@
             {data: 'DT_RowIndex', name: 'DT_RowIndex'},
             {data: 'email', name: 'email'},
             {data: 'created_at', name: 'created_at'},
-            {data: 'action', name: 'action'},
+            // {data: 'action', name: 'action'},
            
                    ],
         buttons: [

@@ -428,8 +428,9 @@
                             <h3 class="footer_title">
                                 Subscribe
                             </h3>
-                            <form action="#" class="newsletter_form">
-                                <input type="text" placeholder="Enter your mail">
+                            <form action="{{route('subscribe')}}" method="POST" class="newsletter_form">
+							@csrf
+                                <input type="email" name="email" placeholder="Enter your mail">
                                 <button type="submit">Subscribe</button>
                             </form>
                             <p class="newsletter_text">Subscribe to recieve our latest promotions.</p>

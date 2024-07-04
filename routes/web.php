@@ -48,6 +48,11 @@ Route::get('checkpayments', [loanapp::class, 'checkpaymentstatus'])
                 ->middleware('auth')->name('checkpayments');
 
 
+## Store emails submitted for subscription
+Route::post('/subscribe', [loanapp::class, 'subscribe'])
+->name("subscribe");
+
+
 ## Get all clients and potential clients who subscribed for the email subscription to
 ## be recieving updates from the System (ADMIN ONLY)
 Route::get('/emailsub', [loanapp::class, 'emailsub'])
