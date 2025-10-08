@@ -4,12 +4,48 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>SYLKAY | HOME</title>
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{env('APP_NAME')}} | HOME</title>
+   <meta name="description" content="Limelight Moneylink Services Limited offers fast, reliable, and affordable loans across Zambia. From payroll-based loans to business and collateral loans, we help individuals and companies access flexible financing with quick approvals and personalized service. Apply today and get funded with ease!">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <!-- <link rel="manifest" href="site.webmanifest"> -->
-    <link rel="shortcut icon" type="image/x-icon" href="{{asset('landing_page/img/favicon.png')}}">
+<!-- Open Graph for Social Media -->
+<meta property="og:title" content="Limelight Moneylink Services Limited - Fast, Reliable Loans in Zambia">
+<meta property="og:description" content="Access quick, secure, and affordable loans with Limelight Moneylink Services Limited. Apply online and get approved fast.">
+<meta property="og:image" content="{{ asset('landing_page/img/loan-preview.jpg') }}">
+<meta property="og:url" content="https://www.limelightmoneylink.com">
+<meta property="og:type" content="website">
+
+<!-- WhatsApp Contact Icons -->
+<link rel="icon" type="image/png" sizes="32x32" href="{{ asset('landing_page/img/favicon.png') }}">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ asset('landing_page/img/apple-touch-icon.png') }}">
+<link rel="shortcut icon" type="image/x-icon" href="{{ asset('landing_page/img/favicon.png') }}">
+
+<!-- WhatsApp Chat Widget (Optional Floating Button) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 25px;
+  right: 25px;
+  background-color: #25D366;
+  color: #fff;
+  border-radius: 50px;
+  text-align: center;
+  font-size: 28px;
+  box-shadow: 2px 2px 3px #999;
+  z-index: 1000;
+}
+.whatsapp-float i {
+  margin-top: 16px;
+}
+</style>
+
+<a href="https://wa.me/260975570214" target="_blank" class="whatsapp-float">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
     <!-- Place favicon.ico in the root directory -->
 
     <!-- CSS here -->
@@ -45,7 +81,7 @@
                             <div class="col-xl-3 col-lg-2">
                                 <div class="logo">
                                     <a href="{{'/'}}">
-                                        <img src="{{asset('landing_page/img/logo.jpg')}}" alt="" width="130" height="50">
+                                        <img src="{{asset('landing_page/img/logo.png')}}" alt="" width="130" height="50">
                                     </a>
                                 </div>
                             </div>
@@ -56,9 +92,7 @@
                                             <li><a href="{{'/'}}">home</a></li>
                                             <li><a href="#about">About</a></li>
                                             <li><a href="{{'payroll'}}">Payroll Loans</a></li>
-                                            <li><a href="{{'auto'}}">Collateral Loans</a></li>
-
-                                            <li><a href="{{route('login')}}">Login</a></li>
+                                            <!-- <li><a href="{{route('login')}}">Login</a></li> -->
                                             <li><a href="#contact">Contact</a></li>
                                         </ul>
                                     </nav>
@@ -67,10 +101,10 @@
                             <div class="col-xl-3 col-lg-3 d-none d-lg-block">
                                 <div class="Appointment">
                                     <div class="phone_num d-none d-xl-block">
-                                        <a href="#"> <i class="fa fa-phone"></i>+260 979419945</a>
+                                        <a href="#"> <i class="fa fa-phone"></i>+260 975570214</a>
                                     </div>
                                     <div class="d-none d-lg-block">
-                                        <a class="boxed-btn4" href="{{'payroll'}}">Apply for a Loan</a>
+                                        <a class="boxed-btn4" href="mailto:info@limelightmoneylink.com">Email Us</a>
                                     </div>
                                 </div>
                             </div>
@@ -94,9 +128,9 @@
                     <div class="col-lg-7 col-md-6">
                         <div class="slider_text">
                             <h3 class="wow fadeInRight" data-wow-duration="1s" data-wow-delay=".1s">Get your loan
-                                instantly with Sylkay</h3>
+                                instantly with {{env('APP_NAME')}}</h3>
                             <div class="sldier_btn wow fadeInLeft" data-wow-duration="1s" data-wow-delay=".2s">
-                                <a href="#" class="boxed-btn3">Get Started</a>
+                                <a href="#" class="boxed-btn3">Contact Us</a>
                             </div>
                         </div>
                     </div>
@@ -191,7 +225,7 @@
                                 <li>No hidden fees</li>
                             </ul>
                             <div class="apply_btn">
-                                <button class="boxed-btn3" type="submit"><a href="{{'payroll'}}">Apply Now</a></button>
+                                <button class="boxed-btn3" type="submit"><a href="">Contact Us</a></button>
                             </div>
                         </div>
                     </div>
@@ -215,7 +249,7 @@
                                 <li>No hidden fees</li>
                             </ul>
                             <div class="apply_btn">
-                                <button class="boxed-btn3" type="submit"><a href="{{'auto'}}">Apply Now</a></button>
+                                <button class="boxed-btn3" type="submit"><a href="">Contact Us</a></button>
                             </div>
                         </div>
                     </div>
@@ -263,7 +297,7 @@
                         <div class="section_title wow fadeInUp" data-wow-duration="1.2s" data-wow-delay=".3s">
                             <h3>Why Choose Us?</h3>
                         </div>
-                        <p class="wow fadeInUp" data-wow-duration="1.2s" data-wow-delay=".4s">We offer clear and frictionless consumer credit loans to help you with whatever you need — from getting extra cash for your studies to buying your dream car. Sylkay Credit is designed to make the process as easy as possible, with a payment plan to set out monthly installments that suit you.</p>
+                        <p class="wow fadeInUp" data-wow-duration="1.2s" data-wow-delay=".4s">We offer clear and frictionless consumer credit loans to help you with whatever you need — from getting extra cash for your studies to buying your dream car. {{env('APP_NAME')}} Credit is designed to make the process as easy as possible, with a payment plan to set out monthly installments that suit you.</p>
                         <div class="about_list">
                             <ul>
                                 <li class="wow fadeInRight" data-wow-duration="1s" data-wow-delay=".5s">Loans with quick
@@ -345,7 +379,7 @@
                 </div>
                 <div class="col-lg-4 col-md-5">
                     <div class="loan_btn wow fadeInUp" data-wow-duration="1.2s" data-wow-delay=".4s">
-                        <a class="boxed-btn3" href="{{'payroll'}}">Apply Now</a>
+                        <a class="boxed-btn3" href="{{'payroll'}}">Contact Us</a>
                     </div>
                 </div>
             </div>
@@ -361,12 +395,12 @@
                         <div class="footer_widget wow fadeInUp" data-wow-duration="1s" data-wow-delay=".3s">
                             <div class="footer_logo">
                                 <a href="#">
-                                   <img src="{{asset('landing_page/img/logo.jpg')}}" alt="" width="130" height="50">
+                                   <img src="{{asset('landing_page/img/logo.png')}}" alt="" width="130" height="50">
                                 </a>
                             </div>
                             <p>
-                                info@sylkay.com <br>
-                                +260 979419945 <br>
+                                info@limelightmoneylinkservices.com <br>
+                                +260 975570214 <br>
                                 Lusaka
                             </p>
                             <div class="socail_links">
@@ -417,7 +451,7 @@
                             </h3>
                             <ul>
                                 <li><a href="#about">About</a></li>
-                                <li><a href="{{route('login')}}">Login</a></li>
+                                <li><a href="mailto:info@moneylinkservices.com">Email</a></li>
                                 <li><a href="#contact">Contact</a></li>
                                 <li><a href="#">Support</a></li>
                             </ul>
@@ -449,7 +483,7 @@
                             Copyright &copy;
                             <script>document.write(new Date().getFullYear());</script> All rights reserved | This
                            website is powered by <a
-                                href="https://" target="_blank">Chanda Chewe</a>
+                                href="" target="_blank">MACROIT INFORMATION TECHNOLOGY</a>
                            
                         </p>
                     </div>

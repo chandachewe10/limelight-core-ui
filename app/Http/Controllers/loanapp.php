@@ -1,4 +1,5 @@
 <?php
+
 namespace App\Http\Controllers;
 
 use RealRashid\SweetAlert\Facades\Alert;
@@ -48,7 +49,6 @@ class loanapp extends Controller
         $employeeData = reg_employee_mst::where('email', "=", $profileclient->email)->firstOrFail();
         $refPaymentMode = ref_payment_mode::all();
         return view('loanapplication', compact('profileclient', 'employeeData', 'refPaymentMode'));
-
     }
 
     /**
@@ -98,10 +98,6 @@ class loanapp extends Controller
 
             toast('Whoops something went wrong, try again!', 'error');
             return redirect('dashboard');
-
-
-
-
         }
 
 
@@ -109,10 +105,10 @@ class loanapp extends Controller
          * Check if the user has already submitted a loan. 
          * If Yes Denie application and redirect back with Msg.
          * 
-         **/ elseif (web_loan_application::where('employee_id', "=", $request->employee_id)->where('approved', "=", 0)->exists()) {
+         **/
+        elseif (web_loan_application::where('employee_id', "=", $request->employee_id)->where('approved', "=", 0)->exists()) {
             toast('It seems You have a pending Loan. First settle this Loan then you can apply later!', 'error');
             return redirect('dashboard');
-
         }
 
 
@@ -120,7 +116,8 @@ class loanapp extends Controller
          * Proceed with Loan submission if the above two conditions  
          * are not met and everything is ok.
          * 
-         **/ else {
+         **/
+        else {
 
             $loan_application = new web_loan_application;
             $loan_application->loan_type = $request->loan_type;
@@ -154,7 +151,6 @@ class loanapp extends Controller
                 $loan_application->right_image = $request->right_image->store('right_images');
                 $loan_application->chassis_number = $request->chassis_number->store('chassis_number_images');
                 $loan_application->mileage = $request->mileage->store('mileage_images');
-
             }
 
 
@@ -179,9 +175,6 @@ class loanapp extends Controller
                     'loan_number' => $loannumber
                 ]);
             }
-
-
-
         }
     }
 
@@ -189,7 +182,6 @@ class loanapp extends Controller
     public function export_borrower()
     {
         return view('Exports.borrowers');
-
     }
 
 
@@ -199,7 +191,6 @@ class loanapp extends Controller
         return view('LoanTerms.client_payroll', [
             'loan_number' => decrypt($loan_number)
         ]);
-
     }
 
 
@@ -208,7 +199,6 @@ class loanapp extends Controller
         return view('LoanTerms.client_auto', [
             'loan_number' => decrypt($loan_number)
         ]);
-
     }
 
     public function terms_private($loan_number)
@@ -216,7 +206,6 @@ class loanapp extends Controller
         return view('LoanTerms.client_private', [
             'loan_number' => decrypt($loan_number)
         ]);
-
     }
 
 
@@ -235,9 +224,6 @@ class loanapp extends Controller
 
         toast('Loan Application submitted successfully!', 'success');
         return redirect('dashboard');
-
-
-
     }
 
 
@@ -308,7 +294,6 @@ class loanapp extends Controller
 
 
         return view('TransactionHistories.checkpayments');
-
     }
 
 
@@ -344,7 +329,6 @@ class loanapp extends Controller
 
         toast('Published Successfully!', 'success');
         return redirect()->back();
-
     }
 
 
@@ -360,7 +344,6 @@ class loanapp extends Controller
 
         $articles = web_article::paginate(1);
         return view('news', compact('articles'));
-
     }
 
 
@@ -376,16 +359,21 @@ class loanapp extends Controller
 
     public function subscribe(Request $request)
     {
-     
+
         $request->validate([
             'email' => 'required|email'
         ]);
+        $email = emailsubscription::where('email', $request->email)->exists();
+        if ($email) {
+            Alert::success('No need you are already subscribed!');
 
+            return redirect('/');
+        }
         emailsubscription::create([
             'email' => $request->email
         ]);
+        Alert::success('Thank you for subscribing. We will get in touch as soon as possible!');
 
-        toast('Thank you for subscribing. We will get in touch as soon as possible!', 'success');
         return redirect('/');
     }
 
@@ -432,7 +420,6 @@ class loanapp extends Controller
     {
 
         return view('Emails.index');
-
     }
 
 
@@ -493,9 +480,6 @@ class loanapp extends Controller
 
         toast('We have recieved your Message. We will get in touch as soon as possible!', 'success');
         return redirect('/');
-
-
-
     }
 
 
@@ -506,8 +490,6 @@ class loanapp extends Controller
     {
 
         return view('Messages.index');
-
-
     }
 
 
@@ -561,8 +543,6 @@ class loanapp extends Controller
     {
 
         return view('Settlements.download');
-
-
     }
 
     /**
@@ -591,12 +571,10 @@ class loanapp extends Controller
                     'loan_applications' => $loan_applications,
                     'loan_status' => $loan_status
                 ]);
-
             }
         } else {
             toast('All Loans have been reviewed!', 'success');
             return redirect()->route('admindashboard');
-
         }
     }
 
@@ -632,12 +610,10 @@ class loanapp extends Controller
                     'loan_applications' => $loan_applications,
                     'loan_status' => $loan_status
                 ]);
-
             }
         } else {
             toast('You have no Loans to review!', 'success');
             return redirect()->route('admindashboard');
-
         }
     }
 
@@ -664,13 +640,10 @@ class loanapp extends Controller
             }
 
             return response()->download(public_path($fileName));
-
         } catch (\Throwable $e) {
             toast('No Loan Agreement Forms have been found!', 'error');
             return redirect()->back();
         }
-
-
     }
 
 
@@ -727,7 +700,7 @@ class loanapp extends Controller
 
 
             // // Compile Loan Agreement if Signature Exists For Both Client and Company Represantative
-// if ($applicant->hasBeenSigned() && auth()->user()->hasBeenSigned()) { 
+            // if ($applicant->hasBeenSigned() && auth()->user()->hasBeenSigned()) { 
 
 
             //   // Loan Agreement For Private or Civil Servants
@@ -750,15 +723,15 @@ class loanapp extends Controller
             // // Loan Agreement For Auto Loans
 
             // if($loan_applications->loan_type == 2){
-//     $pdf = Pdf::loadView('LoanTerms.company_auto', compact('hold_loan','applicant','rep'))
-//     ->setOptions(['defaultFont' => 'sans-serif','isRemoteEnabled' => true]);
-//     $attachment = $pdf->output();
+            //     $pdf = Pdf::loadView('LoanTerms.company_auto', compact('hold_loan','applicant','rep'))
+            //     ->setOptions(['defaultFont' => 'sans-serif','isRemoteEnabled' => true]);
+            //     $attachment = $pdf->output();
 
             //     $fileName = $request->loan_number.'.pdf';
 
             //     Storage::disk("loan_agreement_forms")->put('FORMS/'.$fileName, $attachment);
-//     }
-// }
+            //     }
+            // }
 
             ## Send Email Notification to the user together with the loan number
             ## If Loan Application has been approved successfully
@@ -838,21 +811,21 @@ class loanapp extends Controller
     {
 
         ## Bearer Token
-## Creating Bearer Token
+        ## Creating Bearer Token
         $airtelTokenAccessAttempt = Http::withHeaders([
             "Content-Type" => "application/json",
             "Accept" => "*/*",
 
         ])->post('https://openapiuat.airtel.africa/auth/oauth2/token', [
-                    "client_id" => config('airtelMoMoAPI.client_id'),
-                    "client_secret" => config('airtelMoMoAPI.client_secret'),
-                    "grant_type" => config('airtelMoMoAPI.grant_type'),
-                ]);
+            "client_id" => config('airtelMoMoAPI.client_id'),
+            "client_secret" => config('airtelMoMoAPI.client_secret'),
+            "grant_type" => config('airtelMoMoAPI.grant_type'),
+        ]);
 
 
 
         ## Check if the one testing this system has configured any means of collecting payments
-## from customers. If not stop the process
+        ## from customers. If not stop the process
 
         if ($airtelTokenAccessAttempt->status() != 200) {
 
@@ -861,7 +834,7 @@ class loanapp extends Controller
 
 
             //return "This system uses airtel Mobile Money API (https://developers.airtel.africa/login) for testing transactions
-//in collecting funds from customers. Now it seems you have not configured any API's in `config -> airtelMoMoAPI` and in `.env`";
+            //in collecting funds from customers. Now it seems you have not configured any API's in `config -> airtelMoMoAPI` and in `.env`";
         } else {
 
             $access_token = $airtelTokenAccessAttempt->object();
@@ -892,19 +865,19 @@ class loanapp extends Controller
 
             ])->post('https://openapiuat.airtel.africa/merchant/v1/payments/', [
 
-                        "reference" => "$request->reference",
-                        "subscriber" => [
-                            "country" => "ZM",
-                            "currency" => "ZMW",
-                            "msisdn" => "$request->phone_number"
-                        ],
-                        "transaction" => [
-                            "amount" => "$request->amount",
-                            "country" => "ZM",
-                            "currency" => "ZMW",
-                            "id" => "$id"
-                        ]
-                    ]);
+                "reference" => "$request->reference",
+                "subscriber" => [
+                    "country" => "ZM",
+                    "currency" => "ZMW",
+                    "msisdn" => "$request->phone_number"
+                ],
+                "transaction" => [
+                    "amount" => "$request->amount",
+                    "country" => "ZM",
+                    "currency" => "ZMW",
+                    "id" => "$id"
+                ]
+            ]);
 
 
 
