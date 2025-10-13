@@ -414,18 +414,18 @@ h3 {
   font-size: 14px;
   font-weight: 400;
   border: 0;
-  border: 1px solid #33D4D6;
+  border: 1px solid #A4D65E;
   text-align: center;
-  color: #33D4D6 !important;
+  color: #A4D65E !important;
   text-transform: uppercase;
   cursor: pointer;
 }
 
 /* line 15, ../../Arafath/CL/December/234. Finance/HTML/scss/_btn.scss */
 .boxed-btn:hover {
-  background: #33D4D6;
+  background: #A4D65E;
   color: #fff !important;
-  border: 1px solid #33D4D6;
+  border: 1px solid #A4D65E;
 }
 
 /* line 20, ../../Arafath/CL/December/234. Finance/HTML/scss/_btn.scss */
@@ -436,7 +436,7 @@ h3 {
 /* line 24, ../../Arafath/CL/December/234. Finance/HTML/scss/_btn.scss */
 .boxed-btn3 {
   /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#F91842+0,fd8e5e+100 */
-  background: #33D4D6;
+  background: #A4D65E;
   color: #fff;
   display: inline-block;
   padding: 11px 29px 13px 29px;
@@ -460,8 +460,8 @@ h3 {
 
 /* line 43, ../../Arafath/CL/December/234. Finance/HTML/scss/_btn.scss */
 .boxed-btn3:hover {
-  color: #33D4D6 !important;
-  border: 1px solid #33D4D6;
+  color: #A4D65E !important;
+  border: 1px solid #A4D65E;
   background: transparent;
 }
 
@@ -488,18 +488,18 @@ h3 {
   -o-transition: 0.3s;
   transition: 0.3s;
   cursor: pointer;
-  color: #33D4D6 !important;
-  border: 1px solid #33D4D6;
+  color: #A4D65E !important;
+  border: 1px solid #A4D65E;
   background: transparent;
 }
 
 /* line 67, ../../Arafath/CL/December/234. Finance/HTML/scss/_btn.scss */
 .boxed-btn4:hover {
   color: #fff !important;
-  border: 1px solid #33D4D6;
+  border: 1px solid #A4D65E;
   background: transparent;
   border: 0;
-  background: #33D4D6;
+  background: #A4D65E;
   border: 1px solid transparent;
 }
 
@@ -635,7 +635,7 @@ h3 {
 /* line 2, ../../Arafath/CL/December/234. Finance/HTML/scss/_section_title.scss */
 .section_title span {
   display: inline-block;
-  background: #33D4D6;
+  background: #A4D65E;
   width: 60px;
   height: 3px;
   -webkit-border-radius: 2px;
@@ -1083,7 +1083,7 @@ h3 {
 
 /* line 89, ../../Arafath/CL/December/234. Finance/HTML/scss/_header.scss */
 .header-area .main-header-area .Appointment .phone_num a i {
-  color: #33D4D6;
+  color: #A4D65E;
   font-size: 14px;
   margin-right: 7px;
 }
@@ -1195,7 +1195,7 @@ h3 {
 
 /* line 215, ../../Arafath/CL/December/234. Finance/HTML/scss/_header.scss */
 .header-area .main-header-area .main-menu ul li a:hover {
-  color: #33D4D6;
+  color: #A4D65E;
 }
 
 /* line 219, ../../Arafath/CL/December/234. Finance/HTML/scss/_header.scss */
@@ -1320,7 +1320,7 @@ h3 {
 
 /* line 313, ../../Arafath/CL/December/234. Finance/HTML/scss/_header.scss */
 .header-area .header-top_area .social_media_links a:hover {
-  color: #33D4D6;
+  color: #A4D65E;
 }
 
 /* line 319, ../../Arafath/CL/December/234. Finance/HTML/scss/_header.scss */
@@ -1365,7 +1365,7 @@ h3 {
 
 /* line 343, ../../Arafath/CL/December/234. Finance/HTML/scss/_header.scss */
 .header-area .header-top_area .short_contact_list ul li a i {
-  color: #33D4D6;
+  color: #A4D65E;
   margin-right: 7px;
 }
 
@@ -1848,7 +1848,7 @@ h3 {
   -webkit-border-radius: 50%;
   -moz-border-radius: 50%;
   border-radius: 50%;
-  background: #0A8CFF;
+  background: #FFD700;
   content: '';
   top: 50%;
   -webkit-transform: translateY(-50%);
@@ -2084,7 +2084,7 @@ h3 {
   -webkit-border-radius: 50%;
   -moz-border-radius: 50%;
   border-radius: 50%;
-  background: #33D4D6;
+  background: #A4D65E;
   color: #fff;
   text-align: center;
   line-height: 58px;
@@ -2134,8 +2134,8 @@ h3 {
   line-height: 50px;
   border: 0;
   left: auto;
-  background: #E6F3FF;
-  color: #0A8CFF;
+  background: #F5F9E9;
+  color: #FFD700;
   right: 0;
   left: auto;
 }
@@ -3030,7 +3030,7 @@ p #amount {
   border: none;
   font-size: 14px;
   color: #fff;
-  background: #0A8CFF;
+  background: #FFD700;
   padding: 10px;
   padding: 0 22px;
   cursor: pointer;
@@ -3071,7 +3071,7 @@ p #amount {
 
 /* line 163, ../../Arafath/CL/December/234. Finance/HTML/scss/_footer.scss */
 .footer .copy-right_text .copy_right a {
-  color: #0A8CFF;
+  color: #FFD700;
 }
 
 /* line 168, ../../Arafath/CL/December/234. Finance/HTML/scss/_footer.scss */
@@ -3130,9 +3130,9 @@ p #amount {
 /* line 201, ../../Arafath/CL/December/234. Finance/HTML/scss/_footer.scss */
 .footer .socail_links ul li:hover a {
   color: #fff !important;
-  background: #0A8CFF;
+  background: #FFD700;
   border-color: transparent;
-  border: 1px solid #0A8CFF;
+  border: 1px solid #FFD700;
 }
 
 /* line 1, ../../Arafath/CL/December/234. Finance/HTML/scss/_bradcam.scss */
@@ -3321,7 +3321,7 @@ p #amount {
   -webkit-border-radius: 50%;
   -moz-border-radius: 50%;
   border-radius: 50%;
-  background: #33D4D6;
+  background: #A4D65E;
   color: #fff;
   text-align: center;
   line-height: 58px;
@@ -3371,8 +3371,8 @@ p #amount {
   line-height: 50px;
   border: 0;
   left: auto;
-  background: #E6F3FF;
-  color: #0A8CFF;
+  background: #F5F9E9;
+  color: #FFD700;
   right: 0;
   left: auto;
 }
@@ -3418,16 +3418,16 @@ p #amount {
 
 /* line 12, ../../Arafath/CL/December/234. Finance/HTML/scss/_service.scss */
 .service_area .single_service {
-  /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#0a8cff+0,054680+100 */
-  background: #0a8cff;
+  /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#FFD700+0,054680+100 */
+  background: #FFD700;
   /* Old browsers */
-  background: -moz-linear-gradient(top, #0a8cff 0%, #054680 100%);
+  background: -moz-linear-gradient(top, #FFD700 0%, #054680 100%);
   /* FF3.6-15 */
-  background: -webkit-linear-gradient(top, #0a8cff 0%, #054680 100%);
+  background: -webkit-linear-gradient(top, #FFD700 0%, #054680 100%);
   /* Chrome10-25,Safari5.1-6 */
-  background: linear-gradient(to bottom, #0a8cff 0%, #054680 100%);
+  background: linear-gradient(to bottom, #FFD700 0%, #054680 100%);
   /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
-  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#0a8cff', endColorstr='#054680',GradientType=0 );
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#FFD700', endColorstr='#054680',GradientType=0 );
   /* IE6-9 */
   -webkit-border-radius: 5px;
   -moz-border-radius: 5px;
@@ -3452,7 +3452,7 @@ p #amount {
 
 /* line 33, ../../Arafath/CL/December/234. Finance/HTML/scss/_service.scss */
 .service_area .single_service .info h3 {
-  color: #33D4D6;
+  color: #A4D65E;
   font-weight: 400;
   font-size: 30px;
 }
@@ -3494,7 +3494,7 @@ p #amount {
   left: 0;
   top: 50%;
   transform: translateY(-50%);
-  background: #33D4D6;
+  background: #A4D65E;
 }
 
 /* line 68, ../../Arafath/CL/December/234. Finance/HTML/scss/_service.scss */
@@ -3544,7 +3544,7 @@ p #amount {
   -moz-border-radius: 50%;
   border-radius: 50%;
   background: #DDF0FF;
-  color: #0A8CFF;
+  color: #FFD700;
   text-align: center;
   line-height: 72px;
   font-size: 16px;
@@ -5295,7 +5295,7 @@ h6 {
 
 /* line 14, ../../Arafath/CL/December/234. Finance/HTML/scss/_blog.scss */
 .blog_area a:hover, .blog_area a :hover {
-  background: -webkit-linear-gradient(131deg, #33D4D6 0%, #33D4D6 99%);
+  background: -webkit-linear-gradient(131deg, #A4D65E 0%, #A4D65E 99%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   text-decoration: none;
@@ -5807,7 +5807,7 @@ h6 {
 
 /* line 545, ../../Arafath/CL/December/234. Finance/HTML/scss/_blog.scss */
 .blog_details a:hover {
-  color: #33D4D6;
+  color: #A4D65E;
 }
 
 /* line 550, ../../Arafath/CL/December/234. Finance/HTML/scss/_blog.scss */
@@ -5875,7 +5875,7 @@ h6 {
   left: 10px;
   display: block;
   color: #fff;
-  background-color: #33D4D6;
+  background-color: #A4D65E;
   padding: 8px 15px;
   border-radius: 5px;
 }
@@ -6103,7 +6103,7 @@ h6 {
 
 /* line 843, ../../Arafath/CL/December/234. Finance/HTML/scss/_blog.scss */
 .blog_right_sidebar .tag_cloud_widget ul li a:hover {
-  background: #33D4D6;
+  background: #A4D65E;
   color: #fff !important;
   -webkit-text-fill-color: #fff;
   text-decoration: none;
@@ -6352,7 +6352,7 @@ h6 {
 
 /* line 1209, ../../Arafath/CL/December/234. Finance/HTML/scss/_blog.scss */
 .single-post-area .blog-author a:hover {
-  color: #33D4D6;
+  color: #A4D65E;
 }
 
 /* line 1214, ../../Arafath/CL/December/234. Finance/HTML/scss/_blog.scss */
@@ -6782,7 +6782,7 @@ h6 {
 
 /* line 72, ../../Arafath/CL/December/234. Finance/HTML/scss/_blog_part.scss */
 .blog_part .single-home-blog .card .card-body a {
-  color: #33D4D6;
+  color: #A4D65E;
   text-transform: uppercase;
   -webkit-transition: 0.8s;
   transition: 0.8s;
@@ -6809,7 +6809,7 @@ h6 {
   height: 10px;
   top: 5px;
   left: 0;
-  background-color: #33D4D6;
+  background-color: #A4D65E;
   border-radius: 50%;
 }
 
